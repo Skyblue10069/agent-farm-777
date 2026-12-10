@@ -1,0 +1,159 @@
+name: Agent Farm 777 — Self-Restarting 24/7
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+    inputs:
+      cycle_offset:
+        description: 'Cycle offset'
+        required: false
+        default: '0'
+
+permissions:
+  contents: write
+  actions:  write
+
+concurrency:
+  group: farm-777-singleton
+  cancel-in-progress: false
+
+jobs:
+  farm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+
+    env:
+      GROQ_API_KEY:               ${{ secrets.GROQ_API_KEY }}
+      GEMINI_API_KEY:             ${{ secrets.GEMINI_API_KEY }}
+      OPENROUTER_API_KEY:         ${{ secrets.OPENROUTER_API_KEY }}
+      HF_API_KEY:                 ${{ secrets.HF_API_KEY }}
+      PAYOUT_MOBILE_MONEY_MSISDN: ${{ secrets.PAYOUT_MOBILE_MONEY_MSISDN }}
+      MTN_CLIENT_ID:              ${{ secrets.MTN_CLIENT_ID }}
+      MTN_CLIENT_SECRET:          ${{ secrets.MTN_CLIENT_SECRET }}
+      MTN_SUBSCRIPTION_KEY:       ${{ secrets.MTN_SUBSCRIPTION_KEY }}
+      MTN_WITHDRAWALS_URL:        ${{ secrets.MTN_WITHDRAWALS_URL }}
+      MTN_TARGET_ENVIRONMENT:     ${{ vars.MTN_TARGET_ENVIRONMENT || 'mtncameroon' }}
+      MTN_ENV:                    ${{ vars.MTN_ENV || 'production' }}
+      MTN_LIVE_PAYOUT_ENABLED:    ${{ vars.MTN_LIVE_PAYOUT_ENABLED || 'false' }}
+      GUMROAD_ACCESS_TOKEN:       ${{ secrets.GUMROAD_ACCESS_TOKEN }}
+      MEDIUM_INTEGRATION_TOKEN:   ${{ secrets.MEDIUM_INTEGRATION_TOKEN }}
+      DEVTO_API_KEY:              ${{ secrets.DEVTO_API_KEY }}
+      ISSUEHUNT_API_KEY:          ${{ secrets.ISSUEHUNT_API_KEY }}
+      MAX_BROWSER_AGENTS:         "10"
+      XAF_PER_USD:                "610"
+      MIN_PAYOUT_XAF:             "1000"
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+
+      - name: Install deps
+        run: |
+          pip install --quiet playwright flask apscheduler requests gunicorn 2>/dev/null || true
+          playwright install chromium --with-deps
+
+      - name: Cache Ollama models
+        uses: actions/cache@v4
+        with:
+          path: ~/.ollama/models
+          key: ollama-llama3-3b-v1
+          restore-keys: ollama-llama3-
+
+      - name: Start Ollama (free LLM fallback)
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          ollama serve &>/dev/null &
+          sleep 8
+          # only pull if not cached
+          ollama list | grep -q "llama3.2:3b" || ollama pull llama3.2:3b
+          echo "Ollama ready"
+        continue-on-error: true
+
+      - name: Init 777 agents (first run only)
+        run: python init_777.py
+
+      - name: Run all 777 agents in parallel loops for 5h 45min
+        run: |
+          python - <<'PYEOF'
+          import subprocess, time, sys
+
+          START = time.time()
+          MAX_RUNTIME = 5 * 3600 + 45 * 60
+
+          cycle = 0
+          while (time.time() - START) < MAX_RUNTIME:
+              cycle += 1
+              elapsed = time.time() - START
+              remaining = MAX_RUNTIME - elapsed
+              print(f"\n{'='*60}")
+              print(f"CYCLE {cycle} | elapsed={elapsed/3600:.2f}h | remaining={remaining/60:.0f}min")
+              print(f"{'='*60}")
+
+              try:
+                  result = subprocess.run(
+                      [sys.executable, "parallel_777.py"],
+                      timeout=min(3600, remaining - 60),
+                      cwd="."
+                  )
+                  print(f"Cycle {cycle} exit: {result.returncode}")
+              except subprocess.TimeoutExpired:
+                  print(f"Cycle {cycle} timed out")
+              except Exception as e:
+                  print(f"Cycle {cycle} error: {e}")
+
+              try:
+                  subprocess.run(["git","config","user.email","farm777@agents.local"], check=False)
+                  subprocess.run(["git","config","user.name","Farm 777"], check=False)
+                  subprocess.run(["git","add","-A"], check=False)
+                  subprocess.run(["git","commit","--allow-empty","-m",f"cycle {cycle}"], check=False)
+                  subprocess.run(["git","push"], check=False)
+              except Exception as e:
+                  print(f"Git: {e}")
+
+              rest = min(120, MAX_RUNTIME - (time.time() - START))
+              if rest > 10:
+                  print(f"Resting {rest:.0f}s...")
+                  time.sleep(rest)
+
+          print(f"Done. Runtime: {(time.time()-START)/3600:.2f}h")
+          PYEOF
+
+      - name: Push final state
+        if: always()
+        run: |
+          git config user.email "farm777@agents.local"
+          git config user.name  "Farm 777"
+          git add -A
+          git diff --cached --quiet || git commit -m "final state"
+          git push
+        continue-on-error: true
+
+      - name: Self-restart via GitHub API
+        if: always()
+        run: |
+          curl -s -X POST \
+            -H "Authorization: token ${{ secrets.GITHUB_TOKEN }}" \
+            -H "Accept: application/vnd.github+json" \
+            https://api.github.com/repos/${{ github.repository }}/actions/workflows/survival_777.yml/dispatches \
+            -d '{"ref":"main","inputs":{"cycle_offset":"0"}}' \
+            && echo "Next run triggered" \
+            || echo "Self-restart failed — daily cron will recover"
+
+      - name: Upload logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: farm-777-logs-${{ github.run_number }}
+          path: |
+            parallel_777.log
+            live_feed.json
+            audit_777.jsonl
+          retention-days: 3
+          
