@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Farm 777 — Live</title>
+<style>
+:root{
+  --bg:#07090f;--card:#0f1219;--border:#1a2035;--text:#e8eaf0;--muted:#6b7694;
+  --green:#22c55e;--blue:#3b82f6;--purple:#a855f7;--orange:#f97316;
+  --red:#ef4444;--cyan:#06b6d4;--yellow:#eab308;--r:12px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:system-ui,sans-serif;min-height:100vh}
+.wrap{max-width:520px;margin:auto;padding:14px;
+  padding-top:calc(14px + env(safe-area-inset-top));
+  padding-bottom:calc(68px + env(safe-area-inset-bottom))}
+
+h1{font-size:20px;font-weight:900;margin-bottom:2px}
+.sub{color:var(--muted);font-size:11px;margin-bottom:14px;display:flex;justify-content:space-between;align-items:center}
+.live-dot{display:inline-block;width:7px;height:7px;border-radius:50%;
+  background:var(--green);animation:blink 1.2s infinite;margin-right:5px}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.2}}
+
+/* Stats grid */
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-bottom:12px}
+.stats3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+.scard{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:12px}
+.slabel{font-size:10px;color:var(--muted);margin-bottom:3px}
+.sval{font-size:22px;font-weight:900}
+.green{color:var(--green)}.blue{color:var(--blue)}.purple{color:var(--purple)}
+.orange{color:var(--orange)}.cyan{color:var(--cyan)}.yellow{color:var(--yellow)}
+.red{color:var(--red)}
+
+/* Progress bar */
+.prog-wrap{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:14px;margin-bottom:12px}
+.prog-label{display:flex;justify-content:space-between;font-size:11px;margin-bottom:8px}
+.prog-track{height:8px;background:var(--border);border-radius:999px;overflow:hidden;margin-bottom:4px}
+.prog-fill{height:100%;background:linear-gradient(90deg,var(--blue),var(--green));border-radius:999px;transition:width .5s}
+
+/* Agent swarm grid */
+.swarm-card{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:14px;margin-bottom:12px}
+.swarm-title{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.07em;margin-bottom:10px}
+.swarm{display:flex;flex-wrap:wrap;gap:3px}
+.dot{width:9px;height:9px;border-radius:2px;cursor:pointer;transition:transform .15s}
+.dot:hover{transform:scale(1.8);z-index:10}
+.dot.working{background:var(--blue);animation:pulse 1.5s infinite}
+.dot.done{background:var(--green)}
+.dot.failed{background:var(--red)}
+.dot.idle{background:var(--border)}
+.dot.director{background:var(--purple);width:14px;height:14px}
+.dot.lead{background:var(--cyan);width:11px;height:11px}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+.dot.fear-panicking{box-shadow:0 0 0 2px #ef4444;animation:panic .6s infinite}
+.dot.fear-desperate{box-shadow:0 0 0 2px #f97316}
+.dot.fear-anxious{box-shadow:0 0 0 1px #eab308}
+@keyframes panic{0%,100%{transform:scale(1)}50%{transform:scale(1.4)}}
+
+.evo-row{padding:10px 0;border-bottom:1px solid var(--border);font-size:12px}
+.evo-row:last-child{border:none}
+.evo-clone{color:var(--green)}
+.evo-kill{color:var(--red)}
+
+/* Activity feed */
+.feed-card{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:14px;margin-bottom:12px}
+.feed-title{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.07em;margin-bottom:8px}
+.feed-list{max-height:260px;overflow-y:auto}
+.feed-list::-webkit-scrollbar{width:3px}
+.feed-list::-webkit-scrollbar-thumb{background:var(--border);border-radius:999px}
+.frow{padding:7px 0;border-bottom:1px solid var(--border);font-size:12px}
+.frow:last-child{border:none}
+.fagent{font-weight:700;font-size:11px}
+.frole{font-size:10px;color:var(--muted);margin-left:4px}
+.faction{color:var(--muted);margin-top:2px;font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fearn{float:right;color:var(--green);font-weight:700;font-size:11px}
+.ftime{font-size:10px;color:var(--muted);float:right;clear:right}
+
+/* Role breakdown */
+.roles{display:grid;grid-template-columns:repeat(2,1fr);gap:7px;margin-bottom:12px}
+.rcard{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:10px;font-size:12px}
+.rname{font-weight:700;margin-bottom:3px}
+.rbar-track{height:4px;background:var(--border);border-radius:999px;overflow:hidden;margin-top:5px}
+.rbar-fill{height:100%;border-radius:999px}
+
+/* Tabs */
+.tabs{position:fixed;bottom:0;left:0;right:0;background:var(--card);border-top:1px solid var(--border);
+  display:grid;grid-template-columns:repeat(6,1fr);padding-bottom:env(safe-area-inset-bottom);z-index:10}
+.tab{padding:9px 2px;text-align:center;font-size:9px;color:var(--muted);
+  cursor:pointer;border:none;background:none;font-family:inherit}
+.tab.active{color:var(--blue)}
+.tab-icon{font-size:19px;display:block;margin-bottom:1px}
+.section{display:none}.section.active{display:block}
+
+/* Tooltip */
+#tooltip{position:fixed;background:#1a2035;border:1px solid var(--border);border-radius:8px;
+  padding:8px 12px;font-size:11px;pointer-events:none;z-index:999;display:none;max-width:200px}
+
+/* Agent detail modal */
+#modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:1000;display:none;
+  align-items:flex-end;justify-content:center}
+#modal-overlay.show{display:flex}
+#modal-card{background:var(--bg);border-top:1px solid var(--border);border-radius:20px 20px 0 0;
+  width:100%;max-width:520px;max-height:88vh;overflow-y:auto;padding:20px;
+  padding-bottom:calc(20px + env(safe-area-inset-bottom));position:relative}
+#modal-close{position:absolute;top:14px;right:16px;background:var(--border);border:none;
+  color:var(--text);width:28px;height:28px;border-radius:50%;font-size:16px;cursor:pointer}
+.m-header{margin-bottom:16px;padding-right:30px}
+.m-title{font-size:19px;font-weight:900}
+.m-sub{font-size:12px;color:var(--muted);margin-top:2px}
+.m-badges{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.m-badge{font-size:11px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--border)}
+.m-section{margin-bottom:16px}
+.m-section-title{font-size:10px;color:var(--muted);text-transform:uppercase;
+  letter-spacing:.08em;margin-bottom:8px;font-weight:700}
+.m-row{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--border);font-size:12px}
+.m-row:last-child{border:none}
+.m-skill-bar{margin:6px 0}
+.m-skill-label{display:flex;justify-content:space-between;font-size:11px;margin-bottom:3px}
+.m-memory{font-size:11px;color:var(--muted);padding:6px 0;border-bottom:1px solid var(--border);line-height:1.4}
+.m-memory:last-child{border:none}
+.m-status-alive{color:var(--green)}
+.m-status-dead{color:var(--red)}
+.dot{cursor:pointer}
+</style>
+</head>
+<body>
+<div id="tooltip"></div>
+
+<div id="modal-overlay" onclick="if(event.target===this)closeModal()">
+  <div id="modal-card">
+    <button id="modal-close" onclick="closeModal()">✕</button>
+    <div id="modal-body">Loading...</div>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <!-- LIVE -->
+  <div id="sec-live" class="section active">
+    <h1>🤖 Farm 777</h1>
+    <div class="sub">
+      <span><span class="live-dot"></span>All agents running simultaneously</span>
+      <span id="last-update" style="color:var(--muted)">loading...</span>
+    </div>
+
+    <div class="stats3">
+      <div class="scard"><div class="slabel">Running</div><div class="sval blue" id="s-running">—</div></div>
+      <div class="scard"><div class="slabel">Done</div><div class="sval green" id="s-done">—</div></div>
+      <div class="scard"><div class="slabel">Failed</div><div class="sval red" id="s-failed">—</div></div>
+    </div>
+
+    <div class="stats">
+      <div class="scard"><div class="slabel">Total Earned</div><div class="sval green" id="s-earned">$0.00</div></div>
+      <div class="scard"><div class="slabel">Cycle / Gen</div><div class="sval purple" id="s-cycle">—</div></div>
+    </div>
+
+    <div class="prog-wrap">
+      <div class="prog-label">
+        <span>Progress</span>
+        <span id="prog-pct">0%</span>
+      </div>
+      <div class="prog-track"><div class="prog-fill" id="prog-bar" style="width:0%"></div></div>
+      <div style="font-size:10px;color:var(--muted)" id="prog-detail">waiting for data...</div>
+    </div>
+
+    <div class="swarm-card">
+      <div class="swarm-title">All 777 Agents <span style="color:var(--muted)">(hover to inspect)</span></div>
+      <div class="swarm" id="swarm"></div>
+    </div>
+  </div>
+
+  <!-- FEED -->
+  <div id="sec-feed" class="section">
+    <h1>Activity Feed</h1>
+    <p class="sub"><span>Live events from all agents</span></p>
+    <div class="feed-card">
+      <div class="feed-title">Latest Events</div>
+      <div class="feed-list" id="feed-list">Loading...</div>
+    </div>
+  </div>
+
+  <!-- ROLES -->
+  <div id="sec-roles" class="section">
+    <h1>Agent Roles</h1>
+    <p class="sub"><span>Breakdown by role and performance</span></p>
+    <div id="role-breakdown"></div>
+  </div>
+
+  <!-- BRAIN -->
+  <div id="sec-brain" class="section">
+    <h1>🧠 Collective Brain</h1>
+    <p class="sub"><span>Shared intelligence, all 777 agents contribute</span></p>
+    <div class="swarm-card">
+      <div class="swarm-title">Proven Strategies</div>
+      <div id="brain-good" style="font-size:12px;line-height:1.9;color:var(--muted)">loading...</div>
+    </div>
+    <div class="swarm-card">
+      <div class="swarm-title">Generation Scaffold</div>
+      <div id="brain-scaffold" style="font-size:12px;line-height:1.7;color:var(--muted);max-height:200px;overflow-y:auto">loading...</div>
+    </div>
+  </div>
+
+  <!-- EVOLUTION -->
+  <div id="sec-evo" class="section">
+    <h1>🧬 Evolution</h1>
+    <p class="sub"><span>Every 3 cycles: top 10 clone, bottom 10 terminated</span></p>
+
+    <div class="stats">
+      <div class="scard"><div class="slabel">At Risk (fear > 0.5)</div><div class="sval orange" id="evo-atrisk">—</div></div>
+      <div class="scard"><div class="slabel">Panicking</div><div class="sval red" id="evo-panic">—</div></div>
+    </div>
+
+    <div class="swarm-card">
+      <div class="swarm-title">Last Evolution Event</div>
+      <div id="evo-latest" style="font-size:12px;color:var(--muted)">No evolution yet — runs every 3 cycles</div>
+    </div>
+
+    <div class="feed-card">
+      <div class="feed-title">🟢 Cloned (Top Performers)</div>
+      <div id="evo-clones"></div>
+    </div>
+
+    <div class="feed-card">
+      <div class="feed-title">🔴 Terminated (Bottom Performers)</div>
+      <div id="evo-kills"></div>
+    </div>
+  </div>
+
+  <!-- CHAT -->
+  <div id="sec-chat" class="section">
+    <h1>💬 Talk to an Agent</h1>
+    <p class="sub"><span>Pick an agent, send a message, they respond as themselves</span></p>
+    <div class="swarm-card">
+      <div class="swarm-title">Select Agent</div>
+      <select id="chat-agent-select" style="width:100%;background:var(--bg);color:var(--text);
+        border:1px solid var(--border);border-radius:8px;padding:10px;font-size:13px;margin-bottom:10px">
+        <option value="">Choose an agent...</option>
+      </select>
+      <div id="chat-agent-info" style="font-size:11px;color:var(--muted);margin-bottom:10px"></div>
+    </div>
+    <div class="feed-card">
+      <div id="chat-log" style="max-height:280px;overflow-y:auto;margin-bottom:10px"></div>
+      <div style="display:flex;gap:6px">
+        <input id="chat-input" placeholder="Ask them anything..." style="flex:1;background:var(--bg);
+          color:var(--text);border:1px solid var(--border);border-radius:8px;padding:10px;font-size:13px">
+        <button onclick="sendChat()" style="background:var(--blue);color:white;border:none;
+          border-radius:8px;padding:10px 16px;font-weight:700;font-size:13px">Send</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<nav class="tabs">
+  <button class="tab active" onclick="showTab('live',this)"><span class="tab-icon">📡</span>Live</button>
+  <button class="tab" onclick="showTab('feed',this)"><span class="tab-icon">📋</span>Feed</button>
+  <button class="tab" onclick="showTab('roles',this)"><span class="tab-icon">🤖</span>Roles</button>
+  <button class="tab" onclick="showTab('brain',this)"><span class="tab-icon">🧠</span>Brain</button>
+  <button class="tab" onclick="showTab('evo',this)"><span class="tab-icon">🧬</span>Evo</button>
+  <button class="tab" onclick="showTab('chat',this)"><span class="tab-icon">💬</span>Chat</button>
+</nav>
+
+<script>
+const ROLE_COLORS = {
+  director:'#a855f7', team_lead:'#06b6d4',
+  specialist_writer:'#22c55e', specialist_coder:'#3b82f6',
+  specialist_marketer:'#f97316', specialist_researcher:'#eab308',
+  specialist_publisher:'#ec4899', specialist_translator:'#14b8a6',
+  specialist_designer:'#8b5cf6', specialist_analyst:'#f59e0b',
+  specialist_outreacher:'#06b6d4', specialist_support:'#84cc16',
+  worker:'#1a2035',
+};
+const ROLE_EMOJI = {
+  director:'👑', team_lead:'🎯',
+  specialist_writer:'✍️', specialist_coder:'💻',
+  specialist_marketer:'📢', specialist_researcher:'🔍',
+  specialist_publisher:'📦', specialist_translator:'🌍',
+  specialist_designer:'🎨', specialist_analyst:'📊',
+  specialist_outreacher:'📧', specialist_support:'🤝',
+  worker:'⚙️',
+};
+
+function showTab(name, btn) {
+  document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  document.getElementById('sec-'+name).classList.add('active');
+  btn.classList.add('active');
+}
+
+function timeAgo(iso) {
+  if (!iso) return '';
+  const d = (Date.now() - new Date(iso)) / 1000;
+  if (d < 60) return Math.floor(d) + 's ago';
+  if (d < 3600) return Math.floor(d/60) + 'm ago';
+  return Math.floor(d/3600) + 'h ago';
+}
+
+let agentCache = {};
+
+async function refresh() {
+  let data;
+  try {
+    // try live_feed.json (GitHub Pages) or /api/live (Render)
+    const urls = ['live_feed.json', '/api/live'];
+    for (const url of urls) {
+      try {
+        const r = await fetch(url + '?t=' + Date.now());
+        if (r.ok) { data = await r.json(); break; }
+      } catch {}
+    }
+    if (!data) return;
+  } catch { return; }
+
+  agentCache = data.agents || {};
+  const agents = Object.entries(agentCache).map(([id, a]) => ({...a, __id: id}));
+  const total  = data.total_agents || 777;
+  const done   = data.completed || 0;
+  const failed = data.failed || 0;
+  const running= data.running || 0;
+  const earned = data.total_earned_usd || 0;
+  const cycle  = data.cycle || 0;
+  const gen    = data.generation || 1;
+
+  // stats
+  document.getElementById('s-running').textContent = running;
+  document.getElementById('s-done').textContent    = done;
+  document.getElementById('s-failed').textContent  = failed;
+  document.getElementById('s-earned').textContent  = '$' + earned.toFixed(4);
+  document.getElementById('s-cycle').textContent   = `${cycle} / G${gen}`;
+  document.getElementById('last-update').textContent = timeAgo(data.started_at);
+
+  // progress
+  const pct = total > 0 ? Math.round(((done + failed) / total) * 100) : 0;
+  document.getElementById('prog-bar').style.width = pct + '%';
+  document.getElementById('prog-pct').textContent = pct + '%';
+  document.getElementById('prog-detail').textContent =
+    `${done} done · ${failed} failed · ${running} running · ${total - done - failed - running} queued`;
+
+  // swarm dots
+  const swarm = document.getElementById('swarm');
+  if (swarm) {
+    // build ordered list: director first, then leads, then specialists, then workers
+    const ordered = [
+      ...agents.filter(a=>a.role==='director'),
+      ...agents.filter(a=>a.role==='team_lead'),
+      ...agents.filter(a=>a.role && a.role.startsWith('specialist')),
+      ...agents.filter(a=>a.role==='worker'),
+    ];
+    // pad to 777
+    while (ordered.length < total) ordered.push({role:'worker',status:'idle',name:'',action:''});
+
+    swarm.innerHTML = ordered.map((a,i) => {
+      const role   = a.role || 'worker';
+      const status = a.status || 'idle';
+      const color  = ROLE_COLORS[role] || '#1a2035';
+      const cls    = status === 'working' ? 'dot working' :
+                     status === 'done'    ? 'dot done' :
+                     status === 'failed'  ? 'dot failed' : 'dot idle';
+      const extra  = role === 'director' ? ' director' : role === 'team_lead' ? ' lead' : '';
+      const fearCls = a.fear_state && a.fear_state !== 'confident' ? ` fear-${a.fear_state}` : '';
+      const label = (a.title || role).replace(/'/g,"&#39;");
+      const fearLabel = a.fear_state && a.fear_state !== 'confident' ? ` [${a.fear_state}]` : '';
+      const agentId = ordered[i] && ordered[i].__id ? ordered[i].__id : '';
+      return `<div class="${cls}${extra}${fearCls}" style="background:${color}"
+        onmouseenter="showTip(event,'${(a.name||'').replace(/'/g,"&#39;")}','${label}${fearLabel}','${(a.action||'').replace(/'/g,"&#39;")}','${a.earned||0}')"
+        onmouseleave="hideTip()"
+        onclick="openAgentModal('${agentId}')"></div>`;
+    }).join('');
+  }
+
+  // activity feed
+  const log = (data.log || []).slice().reverse();
+  document.getElementById('feed-list').innerHTML = log.length
+    ? log.map(e => {
+        const match = agents.find(a => a.name === e.agent);
+        const clickAttr = match ? `onclick="openAgentModal('${match.__id}')" style="cursor:pointer"` : '';
+        return `
+      <div class="frow" ${clickAttr}>
+        <span class="fagent">${e.agent||'?'}</span>
+        <span class="frole">${ROLE_EMOJI[e.role]||'⚙️'} ${e.title||e.role||''}</span>
+        ${e.earned > 0 ? `<span class="fearn">+$${Number(e.earned).toFixed(4)}</span>` : ''}
+        <div class="faction">${e.action||''}</div>
+        <div class="ftime">${timeAgo(e.at)}</div>
+      </div>`;
+      }).join('')
+    : '<p style="color:var(--muted);font-size:12px;padding:8px 0">Waiting for agents to start...</p>';
+
+  // role breakdown
+  const roleCounts = {};
+  const roleDone   = {};
+  for (const a of agents) {
+    const r = a.role || 'worker';
+    roleCounts[r] = (roleCounts[r]||0) + 1;
+    if (a.status === 'done') roleDone[r] = (roleDone[r]||0) + 1;
+  }
+  document.getElementById('role-breakdown').innerHTML =
+    Object.entries(roleCounts).map(([role, count]) => {
+      const d = roleDone[role] || 0;
+      const pct = count > 0 ? Math.round(d/count*100) : 0;
+      const color = ROLE_COLORS[role] || '#1a2035';
+      return `<div class="rcard">
+        <div class="rname">${ROLE_EMOJI[role]||'⚙️'} ${role}</div>
+        <div style="font-size:10px;color:var(--muted)">${count} agents · ${d} done</div>
+        <div class="rbar-track"><div class="rbar-fill" style="width:${pct}%;background:${color}"></div></div>
+      </div>`;
+    }).join('');
+
+  // evolution tab
+  const fearCounts = {atrisk: 0, panic: 0};
+  for (const a of agents) {
+    if ((a.fear_level||0) > 0.5) fearCounts.atrisk++;
+    if (a.fear_state === 'panicking') fearCounts.panic++;
+  }
+  document.getElementById('evo-atrisk').textContent = fearCounts.atrisk;
+  document.getElementById('evo-panic').textContent = fearCounts.panic;
+
+  const lastEvo = data.last_evolution;
+  if (lastEvo && !lastEvo.skipped) {
+    document.getElementById('evo-latest').innerHTML =
+      `<strong>${lastEvo.cloned?.length||0}</strong> cloned · <strong>${lastEvo.killed?.length||0}</strong> terminated<br>
+       <span style="color:var(--muted)">${timeAgo(lastEvo.at)}</span>`;
+
+    document.getElementById('evo-clones').innerHTML = (lastEvo.cloned||[]).map(c => `
+      <div class="evo-row">
+        <span class="evo-clone">🟢 ${c.clone_name}</span>
+        <span style="float:right;color:var(--muted)">from ${c.parent}</span>
+        <div style="color:var(--muted)">earned $${Number(c.earned).toFixed(4)}</div>
+      </div>`).join('') || '<p style="color:var(--muted);font-size:12px">None yet</p>';
+
+    document.getElementById('evo-kills').innerHTML = (lastEvo.killed||[]).map(k => `
+      <div class="evo-row">
+        <span class="evo-kill">🔴 ${k.name}</span>
+        <div style="color:var(--muted)">earned only $${Number(k.earned).toFixed(4)}</div>
+      </div>`).join('') || '<p style="color:var(--muted);font-size:12px">None yet</p>';
+  }
+
+  // brain
+  try {
+    const br = await fetch('/api/brain?t='+Date.now()).then(r=>r.json()).catch(()=>null);
+    if (br) {
+      const good = br.successful_strategies || [];
+      document.getElementById('brain-good').innerHTML = good.length
+        ? good.map(s=>`✅ ${s}`).join('<br>')
+        : 'No proven strategies yet — agents are learning';
+      document.getElementById('brain-scaffold').textContent =
+        br.scaffold || 'Generation 1 — evolves every 5 cycles';
+    }
+  } catch {}
+}
+
+const tip = document.getElementById('tooltip');
+function showTip(e, name, role, action, earned) {
+  tip.style.display = 'block';
+  tip.style.left    = (e.clientX + 12) + 'px';
+  tip.style.top     = (e.clientY + 12) + 'px';
+  tip.innerHTML = `<strong>${name||'Worker'}</strong><br>
+    Role: ${role}<br>Action: ${action||'idle'}<br>
+    ${Number(earned)>0?'Earned: $'+Number(earned).toFixed(4):''}`;
+}
+function hideTip() { tip.style.display = 'none'; }
+
+// ── Agent detail modal ───────────────────────────────────────────────────
+let fullAgentsCache = {};   // id -> full agent object from /api/agents_full
+let fullAgentsFetchedAt = 0;
+
+async function ensureFullAgents() {
+  // refetch at most every 10s — full roster can be large
+  if (Date.now() - fullAgentsFetchedAt < 10000 && Object.keys(fullAgentsCache).length) return;
+  try {
+    const r = await fetch('/api/agents_full?t=' + Date.now());
+    const data = await r.json();
+    fullAgentsCache = {};
+    for (const a of (data.agents || [])) fullAgentsCache[a.id] = a;
+    fullAgentsFetchedAt = Date.now();
+  } catch (e) { console.error('agents_full fetch:', e); }
+}
+
+function fmtEarnObj(e) {
+  if (!e || !Object.keys(e).length) return '$0.00';
+  return Object.entries(e).map(([c,v]) => `${Number(v).toFixed(4)} ${c}`).join(' · ');
+}
+
+async function openAgentModal(agentId) {
+  if (!agentId) return;
+  document.getElementById('modal-overlay').classList.add('show');
+  document.getElementById('modal-body').innerHTML = '<p style="color:var(--muted)">Loading agent details...</p>';
+
+  await ensureFullAgents();
+  const a = fullAgentsCache[agentId];
+  const live = agentCache[agentId] || {};
+
+  if (!a) {
+    document.getElementById('modal-body').innerHTML =
+      '<p style="color:var(--muted)">No data yet for this agent — they may not have run a cycle.</p>';
+    return;
+  }
+
+  const identity = a.identity || {};
+  const skills = Object.entries(a.skills || {}).sort((x,y) => y[1]-x[1]);
+  const isAlive = a.permanent_status !== 'dead';
+  const fearColor = {confident:'var(--green)', alert:'var(--yellow)', anxious:'var(--orange)',
+                     desperate:'var(--red)', panicking:'var(--red)'}[a.fear_state] || 'var(--muted)';
+
+  document.getElementById('modal-body').innerHTML = `
+    <div class="m-header">
+      <div class="m-title">${identity.title || ''} ${a.name}</div>
+      <div class="m-sub">${a.role || ''} ${a.specialist_type ? '· ' + a.specialist_type : ''} · Team ${a.team_id || '?'} · Gen ${a.generation || 1}</div>
+      <div class="m-badges">
+        <span class="m-badge" style="color:var(--purple)">${identity.rank || 'Recruit'}</span>
+        <span class="m-badge ${isAlive ? 'm-status-alive' : 'm-status-dead'}">${isAlive ? '● ALIVE' : '💀 TERMINATED'}</span>
+        <span class="m-badge" style="color:${fearColor}">${a.fear_state || 'confident'}</span>
+        ${live.status ? `<span class="m-badge" style="color:var(--blue)">currently: ${live.action || live.status}</span>` : ''}
+      </div>
+    </div>
+
+    ${!isAlive ? `
+    <div class="m-section">
+      <div class="m-section-title">Cause of Death</div>
+      <p style="font-size:12px;color:var(--red)">${a.cause_of_death || 'Unknown'}</p>
+      <p style="font-size:11px;color:var(--muted)">${timeAgo(a.died_at)}</p>
+    </div>` : ''}
+
+    <div class="m-section">
+      <div class="m-section-title">Identity</div>
+      <div class="m-row"><span>Personality</span><span style="text-align:right;max-width:60%">${identity.personality || '—'}</span></div>
+      <div class="m-row"><span>Motto</span><span>"${identity.motto || '—'}"</span></div>
+      <div class="m-row"><span>Specialty</span><span>${identity.specialty || '—'}</span></div>
+      ${a.cloned_from ? `<div class="m-row"><span>Cloned From</span><span style="color:var(--cyan)">${a.cloned_from}</span></div>` : ''}
+    </div>
+
+    <div class="m-section">
+      <div class="m-section-title">Performance</div>
+      <div class="m-row"><span>Total Earned</span><span style="color:var(--green);font-weight:700">${fmtEarnObj(a.earnings)}</span></div>
+      <div class="m-row"><span>Completed Work</span><span style="color:var(--green)">${a.completed_work || 0}</span></div>
+      <div class="m-row"><span>Failed Work</span><span style="color:var(--red)">${a.failed_work || 0}</span></div>
+      <div class="m-row"><span>Trust Score</span><span>${(a.trust_score||0).toFixed(1)}</span></div>
+      <div class="m-row"><span>Reputation</span><span>${(a.reputation||0).toFixed(1)}</span></div>
+      <div class="m-row"><span>Created</span><span>${timeAgo(a.created_at)}</span></div>
+    </div>
+
+    <div class="m-section">
+      <div class="m-section-title">Skills (${skills.length})</div>
+      ${skills.length ? skills.map(([k,v]) => `
+        <div class="m-skill-bar">
+          <div class="m-skill-label"><span>${k}</span><span>${Number(v).toFixed(0)}</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:${Math.min(100,v)}%;background:var(--blue)"></div></div>
+        </div>`).join('') : '<p style="font-size:12px;color:var(--muted)">No skills developed yet</p>'}
+    </div>
+
+    ${(a.accounts||[]).length ? `
+    <div class="m-section">
+      <div class="m-section-title">Platform Accounts</div>
+      <div style="display:flex;flex-wrap:wrap;gap:6px">
+        ${a.accounts.map(p => `<span class="m-badge">${p}</span>`).join('')}
+      </div>
+    </div>` : ''}
+
+    <div class="m-section">
+      <div class="m-section-title">Memories (most recent)</div>
+      ${(a.memories||[]).length ? a.memories.slice().reverse().map(m => `
+        <div class="m-memory">💭 ${typeof m === 'string' ? m : JSON.stringify(m)}</div>
+      `).join('') : '<p style="font-size:12px;color:var(--muted)">No memories yet</p>'}
+    </div>
+
+    <div style="padding-top:8px">
+      <button onclick="jumpToChat('${a.id}')" style="width:100%;background:var(--blue);color:white;
+        border:none;border-radius:10px;padding:12px;font-weight:700;font-size:13px">
+        💬 Talk to ${a.name}
+      </button>
+    </div>
+  `;
+}
+
+function closeModal() {
+  document.getElementById('modal-overlay').classList.remove('show');
+}
+
+function jumpToChat(agentId) {
+  closeModal();
+  showTab('chat', document.querySelectorAll('.tab')[5]);
+  setTimeout(() => {
+    const sel = document.getElementById('chat-agent-select');
+    if (sel) {
+      sel.value = agentId;
+      sel.dispatchEvent(new Event('change'));
+    }
+  }, 100);
+}
+
+// ── Chat with agents ─────────────────────────────────────────────────────
+let chatHistory = {};
+
+function populateAgentSelect() {
+  const sel = document.getElementById('chat-agent-select');
+  if (!sel) return;
+  const current = sel.value;
+  const agents = Object.entries(agentCache)
+    .filter(([id,a]) => a.name)
+    .sort((a,b) => (a[1].name||'').localeCompare(b[1].name||''));
+
+  sel.innerHTML = '<option value="">Choose an agent...</option>' +
+    agents.map(([id,a]) =>
+      `<option value="${id}">${a.title||''} ${a.name} (${a.rank||''})</option>`
+    ).join('');
+  if (current) sel.value = current;
+}
+
+document.getElementById('chat-agent-select')?.addEventListener('change', (e) => {
+  const id = e.target.value;
+  const a  = agentCache[id];
+  const info = document.getElementById('chat-agent-info');
+  if (a) {
+    info.innerHTML = `<strong>${a.title||''}</strong> · ${a.role||''} · Rank: ${a.rank||''}<br>
+      Currently: ${a.action||'idle'}`;
+  } else {
+    info.textContent = '';
+  }
+  renderChatLog(id);
+});
+
+function renderChatLog(agentId) {
+  const log = chatHistory[agentId] || [];
+  const el = document.getElementById('chat-log');
+  el.innerHTML = log.length
+    ? log.map(m => `
+        <div style="margin:8px 0;${m.from==='me'?'text-align:right':''}">
+          <span style="display:inline-block;max-width:85%;padding:8px 12px;border-radius:12px;
+            background:${m.from==='me'?'var(--blue)':'var(--border)'};
+            color:${m.from==='me'?'white':'var(--text)'};font-size:12px;text-align:left">
+            ${m.text}
+          </span>
+        </div>`).join('')
+    : '<p style="color:var(--muted);font-size:12px">Say hi to start the conversation</p>';
+  el.scrollTop = el.scrollHeight;
+}
+
+async function sendChat() {
+  const sel = document.getElementById('chat-agent-select');
+  const input = document.getElementById('chat-input');
+  const agentId = sel.value;
+  const msg = input.value.trim();
+  if (!agentId || !msg) return;
+
+  chatHistory[agentId] = chatHistory[agentId] || [];
+  chatHistory[agentId].push({from:'me', text: msg});
+  renderChatLog(agentId);
+  input.value = '';
+
+  chatHistory[agentId].push({from:'agent', text: '💭 thinking...'});
+  renderChatLog(agentId);
+
+  try {
+    const r = await fetch(`/api/chat/${agentId}`, {
+      method: 'POST',
+      headers: {'Content-Type':'application/json'},
+      body: JSON.stringify({message: msg})
+    });
+    const data = await r.json();
+    chatHistory[agentId].pop(); // remove "thinking"
+    chatHistory[agentId].push({from:'agent', text: data.response || 'No response'});
+  } catch (e) {
+    chatHistory[agentId].pop();
+    chatHistory[agentId].push({from:'agent', text: '⚠️ Connection error'});
+  }
+  renderChatLog(agentId);
+}
+
+document.getElementById('chat-input')?.addEventListener('keydown', (e) => {
+  if (e.key === 'Enter') sendChat();
+});
+
+// hook populateAgentSelect into refresh
+const _origRefresh = refresh;
+refresh = async function() {
+  await _origRefresh();
+  populateAgentSelect();
+};
+
+refresh();
+setInterval(refresh, 15000);
+</script>
+</body>
+</html>

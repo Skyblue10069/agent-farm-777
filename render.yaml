@@ -1,0 +1,59 @@
+services:
+  - type: web
+    name: agent-farm-777
+    env: python
+    plan: free
+    buildCommand: |
+      pip install -r requirements.txt
+      playwright install chromium
+      playwright install-deps chromium
+    startCommand: gunicorn main_render:app --bind 0.0.0.0:$PORT --workers 1 --threads 8 --timeout 300
+
+    envVars:
+      # ── Free LLM (pick at least one — groq is fastest) ─────────────────────
+      - key: GROQ_API_KEY
+        sync: false          # groq.com → free signup → API Keys
+      - key: GEMINI_API_KEY
+        sync: false          # aistudio.google.com → free
+      - key: OPENROUTER_API_KEY
+        sync: false          # openrouter.ai → free models
+      - key: HF_API_KEY
+        sync: false          # huggingface.co → free
+
+      # ── MTN MoMo payout ────────────────────────────────────────────────────
+      - key: PAYOUT_MOBILE_MONEY_MSISDN
+        sync: false          # your number e.g. 237650832850
+      - key: MTN_CLIENT_ID
+        sync: false
+      - key: MTN_CLIENT_SECRET
+        sync: false
+      - key: MTN_SUBSCRIPTION_KEY
+        sync: false
+      - key: MTN_WITHDRAWALS_URL
+        sync: false
+      - key: MTN_TARGET_ENVIRONMENT
+        value: mtncameroon
+      - key: MTN_ENV
+        value: production
+      - key: MTN_LIVE_PAYOUT_ENABLED
+        value: "false"       # flip to "true" when MTN keys are ready
+
+      # ── Income platforms ───────────────────────────────────────────────────
+      - key: GUMROAD_ACCESS_TOKEN
+        sync: false
+      - key: MEDIUM_INTEGRATION_TOKEN
+        sync: false
+      - key: DEVTO_API_KEY
+        sync: false
+      - key: ISSUEHUNT_API_KEY
+        sync: false
+
+      # ── Farm config ────────────────────────────────────────────────────────
+      - key: AGENT_COUNT
+        value: "777"
+      - key: MAX_BROWSER_AGENTS
+        value: "3"           # Render free = 512MB RAM, keep browsers low
+      - key: MIN_PAYOUT_XAF
+        value: "1000"
+      - key: XAF_PER_USD
+        value: "610"
