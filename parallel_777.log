@@ -1638,3 +1638,35 @@
 2026-12-11 17:36:14,620 [INFO] Brain evolving to generation 11...
 2026-12-11 17:36:14,623 [INFO] Brain evolved to generation 11. Synthesis stored.
 2026-12-11 17:36:14,623 [INFO] Brain evolved
+2026-12-11 17:38:16,441 [INFO] === Starting parallel run: 777 agents, cycle 51 ===
+2026-12-11 17:38:18,389 [INFO] [4743cef76fee] Browser started
+2026-12-11 17:38:18,561 [INFO] [51b341d811eb] Browser started
+2026-12-11 17:38:18,737 [INFO] [b3554c5d14eb] Browser started
+2026-12-11 17:38:18,793 [INFO] [9d150d9f0a13] Browser started
+2026-12-11 17:38:18,948 [INFO] [a0701140c731] Browser started
+2026-12-11 17:38:19,035 [INFO] [b3e5382a0183] Browser started
+2026-12-11 17:38:19,039 [INFO] [4a9979d09cf1] Browser started
+2026-12-11 17:40:16,736 [INFO] Progress: 50/777 agents done, $0.0000 earned
+2026-12-11 17:40:17,122 [INFO] Progress: 100/777 agents done, $0.0000 earned
+2026-12-11 17:40:17,387 [INFO] Progress: 150/777 agents done, $0.0000 earned
+2026-12-11 17:40:17,533 [INFO] Progress: 200/777 agents done, $0.0000 earned
+2026-12-11 17:40:17,736 [INFO] Progress: 250/777 agents done, $0.0000 earned
+2026-12-11 17:40:17,969 [INFO] Progress: 300/777 agents done, $0.0000 earned
+2026-12-11 17:40:18,029 [INFO] Progress: 350/777 agents done, $0.0000 earned
+2026-12-11 17:40:19,215 [INFO] Progress: 400/777 agents done, $0.0000 earned
+2026-12-11 17:40:19,700 [INFO] [9595451de004] Browser started
+2026-12-11 17:40:20,243 [INFO] [ac1eaa951685] Browser started
+2026-12-11 17:40:20,452 [INFO] [062513b9a71a] Browser started
+2026-12-11 17:40:20,762 [INFO] [d4c39952ae47] Browser started
+2026-12-11 17:40:20,947 [INFO] [a64f5d053ee2] Browser started
+2026-12-11 17:40:21,065 [INFO] [97622d9e41b6] Browser started
+2026-12-11 17:40:21,178 [INFO] [51e209c26aef] Browser started
+2026-12-11 17:42:16,856 [INFO] Progress: 450/777 agents done, $0.0000 earned
+2026-12-11 17:42:17,223 [INFO] Progress: 500/777 agents done, $0.0000 earned
+2026-12-11 17:42:17,475 [INFO] Progress: 550/777 agents done, $0.0000 earned
+2026-12-11 17:42:17,671 [INFO] Progress: 600/777 agents done, $0.0000 earned
+2026-12-11 17:42:17,845 [INFO] Progress: 650/777 agents done, $0.0000 earned
+2026-12-11 17:42:18,067 [INFO] Progress: 700/777 agents done, $0.0000 earned
+2026-12-11 17:42:18,208 [INFO] Progress: 750/777 agents done, $0.0000 earned
+2026-12-11 17:42:18,820 [INFO] === All 777 agents done. Total earned: $0.0000 ===
+2026-12-11 17:42:18,829 [WARNING] Evolution cycle: cannot import name 'SKILL_POOLS' from 'agent_identity' (/home/runner/work/agent-farm-777/agent-farm-777/agent_identity.py)
