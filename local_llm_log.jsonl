@@ -334136,3 +334136,7 @@
 {"action": "ask_error", "error": "timed out", "at": "2026-12-13T10:48:25.897355"}
 {"action": "ask_error", "error": "timed out", "at": "2026-12-13T10:48:25.898451"}
 {"action": "ask_error", "error": "timed out", "at": "2026-12-13T10:48:26.810226"}
+{"action": "ask", "model": "llama3.2:3b", "ok": true, "tokens": 102, "at": "2026-12-13T10:50:48.029280"}
+{"action": "ask", "model": "llama3.2:3b", "ok": true, "tokens": 67, "at": "2026-12-13T10:50:58.162806"}
+{"action": "ask", "model": "llama3.2:3b", "ok": true, "tokens": 115, "at": "2026-12-13T10:51:13.672936"}
+{"action": "ask", "model": "llama3.2:3b", "ok": true, "tokens": 198, "at": "2026-12-13T10:51:41.229596"}
