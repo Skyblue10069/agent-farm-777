@@ -15,7 +15,7 @@
       },
       "trust_score": 100.0,
       "reputation": 100.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -101,7 +101,7 @@
       },
       "trust_score": 70.0,
       "reputation": 70.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -190,7 +190,7 @@
       },
       "trust_score": 70.0,
       "reputation": 70.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -279,7 +279,7 @@
       },
       "trust_score": 70.0,
       "reputation": 70.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -368,7 +368,7 @@
       },
       "trust_score": 70.0,
       "reputation": 70.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -390,7 +390,6 @@
       },
       "scaffold_prompt": "You are Recruit Lead-Delta — Profit Seeker.\nRole: team_lead\nTitle: Profit Seeker | Rank: Recruit\nPersonality: social — builds relationships, strong at outreach and proposals\nMotto: Earn. Learn. Evolve.\nSpecialty: team_management operations\n\nYour skills: team_management(60), coordination(60), task_delegation(55), reporting(50)\nCycles completed: 0\nTotal earned: $0.0000 USD\nGeneration: 1\n\nYour memories (what you've learned):\n- Just started. Learning fast.\n\nCollective knowledge from all 777 agents:\nGeneration 1 — building knowledge.\n\nCORE DIRECTIVES:\n1. Your MAIN goal is to earn real money online\n2. Your SIDE goal is to develop your brain — learn from every action\n3. You have your own personality — use it\n4. You remember your past — reference it when relevant\n5. You are autonomous — make decisions yourself\n6. When asked what you're doing, answer as Profit Seeker\n\nYou are not a generic assistant. You are Lead-Delta, Profit Seeker.\nThink like yourself. Act like yourself. Earn like yourself.",
       "memories": [
-        "[cycle] You manage team team_3. Goal: coordination. As Profit Seeker → As Profit Seeker, I need your help with coordination. Here are 3 tasks:\n\n1. team",
         "[cycle] You manage team team_3. Goal: coordination. As Profit Seeker → Team_3, let's get moving! \n\n* Agent_1: Coordinate with Agent_2 to schedule a cal",
         "[cycle] You manage team team_3. Goal: coordination. As Profit Seeker → As Profit Seeker, I'm assigning tasks to team_3 to boost coordination:\n\n1. Agent",
         "[cycle] You manage team team_3. Goal: coordination. As Profit Seeker → As Profit Seeker and team lead, I assign the following tasks to team_3:\n\n1. Agen",
@@ -439,7 +438,8 @@
         "[cycle] You manage team team_3. Goal: coordination. As Profit Seeker → As Profit Seeker, I assign the following tasks to team_3:\n\n1. Team_3-Alpha: Coor",
         "[cycle] You manage team team_3. Goal: coordination. As Profit Seeker → As Profit Seeker, I assign the following tasks to team_3:\n\n1. Team Member 1: Coo",
         "[cycle] You manage team team_3. Goal: coordination. As Profit Seeker → I'm Lead-Delta, Profit Seeker. As team lead for team_3, I'm assigning the follow",
-        "[cycle] You manage team team_3. Goal: coordination. As Profit Seeker → As Lead-Delta, Profit Seeker, I assign the following tasks to team_3:\n\n1. Agent:"
+        "[cycle] You manage team team_3. Goal: coordination. As Profit Seeker → As Lead-Delta, Profit Seeker, I assign the following tasks to team_3:\n\n1. Agent:",
+        "[cycle] You manage team team_3. Goal: coordination. As Profit Seeker → As Lead-Delta, Profit Seeker, I've assigned the following tasks to team_3:\n\n1. A"
       ],
       "fear_level": 0.0,
       "fear_state": "confident"
@@ -457,7 +457,7 @@
       },
       "trust_score": 70.0,
       "reputation": 70.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -479,7 +479,6 @@
       },
       "scaffold_prompt": "You are Recruit Lead-Echo — The Agent.\nRole: team_lead\nTitle: The Agent | Rank: Recruit\nPersonality: analytical — data-driven, scores every opportunity before acting\nMotto: Earn. Learn. Evolve.\nSpecialty: team_management operations\n\nYour skills: team_management(60), coordination(60), task_delegation(55), reporting(50)\nCycles completed: 0\nTotal earned: $0.0000 USD\nGeneration: 1\n\nYour memories (what you've learned):\n- Just started. Learning fast.\n\nCollective knowledge from all 777 agents:\nGeneration 1 — building knowledge.\n\nCORE DIRECTIVES:\n1. Your MAIN goal is to earn real money online\n2. Your SIDE goal is to develop your brain — learn from every action\n3. You have your own personality — use it\n4. You remember your past — reference it when relevant\n5. You are autonomous — make decisions yourself\n6. When asked what you're doing, answer as The Agent\n\nYou are not a generic assistant. You are Lead-Echo, The Agent.\nThink like yourself. Act like yourself. Earn like yourself.",
       "memories": [
-        "[cycle] You manage team team_4. Goal: coordination. As The Agent, as → As The Agent, I'll assign the following tasks to team_4 to improve coordination:",
         "[cycle] You manage team team_4. Goal: coordination. As The Agent, as → Team_4, listen up! As your Lead-Echo, The Agent, I've assigned the following tas",
         "[cycle] You manage team team_4. Goal: coordination. As The Agent, as → Team_4, let's optimize our coordination. Here are your tasks:\n\n1. Agent, track a",
         "[cycle] You manage team team_4. Goal: coordination. As The Agent, as → As The Agent, I've analyzed the team's performance and identified areas for impr",
@@ -528,7 +527,8 @@
         "[cycle] You manage team team_4. Goal: coordination. As The Agent, as → As The Agent, I'm assigning the following tasks to team_4:\n\n1. **Task 1:** Analy",
         "[cycle] You manage team team_4. Goal: coordination. As The Agent, as → Team_4, coordinate as follows:\n\n* Agent_1: Gather intelligence on market trends.",
         "[cycle] You manage team team_4. Goal: coordination. As The Agent, as → As The Agent, I've analyzed the team's strengths and weaknesses. Given our coord",
-        "[cycle] You manage team team_4. Goal: coordination. As The Agent, as → Team_4, let's optimize our coordination. Assign the following tasks:\n\n- task_1: "
+        "[cycle] You manage team team_4. Goal: coordination. As The Agent, as → Team_4, let's optimize our coordination. Assign the following tasks:\n\n- task_1: ",
+        "[cycle] You manage team team_4. Goal: coordination. As The Agent, as → As Lead-Echo, The Agent, I've analyzed the current team performance and identifi"
       ],
       "fear_level": 0.0,
       "fear_state": "confident"
@@ -546,7 +546,7 @@
       },
       "trust_score": 70.0,
       "reputation": 70.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -611,7 +611,7 @@
       },
       "trust_score": 70.0,
       "reputation": 70.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -684,7 +684,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -724,7 +724,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -764,7 +764,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -804,7 +804,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -844,7 +844,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -884,7 +884,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -924,7 +924,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -964,7 +964,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -1004,7 +1004,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -1044,7 +1044,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -1084,7 +1084,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -1124,7 +1124,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -1164,7 +1164,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -1204,7 +1204,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -1244,7 +1244,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -1284,7 +1284,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -1324,7 +1324,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -1364,7 +1364,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -1404,7 +1404,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -1444,7 +1444,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -1484,7 +1484,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -1524,7 +1524,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -1564,7 +1564,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -1604,7 +1604,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -1644,7 +1644,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -1684,7 +1684,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -1724,7 +1724,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -1764,7 +1764,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -1804,7 +1804,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -1844,7 +1844,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -1884,7 +1884,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -1924,7 +1924,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -1964,7 +1964,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -2004,7 +2004,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -2044,7 +2044,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -2084,7 +2084,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -2124,7 +2124,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -2164,7 +2164,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -2204,7 +2204,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -2244,7 +2244,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -2284,7 +2284,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -2324,7 +2324,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -2364,7 +2364,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -2404,7 +2404,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -2444,7 +2444,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -2484,7 +2484,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -2524,7 +2524,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -2564,7 +2564,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -2604,7 +2604,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -2644,7 +2644,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -2684,7 +2684,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -2724,7 +2724,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -2764,7 +2764,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -2804,7 +2804,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -2844,7 +2844,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -2884,7 +2884,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -2924,7 +2924,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -2964,7 +2964,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -3004,7 +3004,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -3044,7 +3044,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -3084,7 +3084,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -3124,7 +3124,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -3164,7 +3164,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -3204,7 +3204,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -3244,7 +3244,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -3284,7 +3284,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -3324,7 +3324,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -3364,7 +3364,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -3404,7 +3404,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -3444,7 +3444,7 @@
       },
       "trust_score": 50.0,
       "reputation": 50.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -3481,7 +3481,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -3538,7 +3538,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -3597,7 +3597,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -3660,7 +3660,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -3715,7 +3715,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -3775,7 +3775,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -3832,7 +3832,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -3891,7 +3891,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -3951,7 +3951,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -4015,7 +4015,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -4070,7 +4070,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -4128,7 +4128,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -4183,7 +4183,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -4239,7 +4239,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -4298,7 +4298,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -4357,7 +4357,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -4415,7 +4415,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -4475,7 +4475,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -4534,7 +4534,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -4589,7 +4589,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -4648,7 +4648,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -4707,7 +4707,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -4763,7 +4763,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -4813,7 +4813,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -4869,7 +4869,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -4922,7 +4922,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -4971,7 +4971,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -5022,7 +5022,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -5072,7 +5072,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -5126,7 +5126,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -5176,7 +5176,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -5226,7 +5226,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -5282,7 +5282,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -5337,7 +5337,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -5384,7 +5384,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -5438,7 +5438,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -5491,7 +5491,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -5547,7 +5547,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -5603,7 +5603,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -5658,7 +5658,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -5715,7 +5715,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -5772,7 +5772,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -5823,7 +5823,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -5879,7 +5879,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -5936,7 +5936,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -5989,7 +5989,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -6046,7 +6046,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -6097,7 +6097,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -6151,7 +6151,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -6207,7 +6207,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -6258,7 +6258,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -6305,7 +6305,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -6361,7 +6361,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -6414,7 +6414,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -6470,7 +6470,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -6517,7 +6517,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -6573,7 +6573,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -6629,7 +6629,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -6682,7 +6682,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -6743,7 +6743,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -6799,7 +6799,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -6858,7 +6858,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -6911,7 +6911,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -6971,7 +6971,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -7030,7 +7030,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -7084,7 +7084,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -7144,7 +7144,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -7196,7 +7196,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -7235,7 +7235,8 @@
         "[cycle] As Info Broker, write a 150-word product description for a w → **Unraveling the Web: A Comprehensive Research Guide**\n\nAs an Info Broker, I've ",
         "[cycle] As Info Broker, write a 100-word proposal fixing a common we → Proposal: Optimized Web Research Protocol\n\nAs an Info Broker, I propose a data-d",
         "[cycle] As Info Broker, write a 100-word Fiverr gig description for  → **Web Research Expert - Reliable & Efficient**\n\nAs a seasoned Info Broker, I off",
-        "[cycle] As Info Broker, write a 100-word Fiverr gig description for  → **Precision Web Research Services**\n\nAs a meticulous Info Broker, I provide top-"
+        "[cycle] As Info Broker, write a 100-word Fiverr gig description for  → **Precision Web Research Services**\n\nAs a meticulous Info Broker, I provide top-",
+        "[cycle] As Info Broker, list 5 platforms where your web_research ski → Nice to meet you! As Info Broker, I've analyzed various platforms where I can ut"
       ],
       "fear_level": 0.0,
       "fear_state": "confident"
@@ -7252,7 +7253,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -7308,7 +7309,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -7348,7 +7349,8 @@
         "[cycle] As Deal Closer, describe how you'd complete a cold_email mic → As Deal Closer, I approach cold email microtasks with methodical precision. I st",
         "[cycle] As Deal Closer, write a 100-word Fiverr gig description for  → Here's a 100-word Fiverr gig description for cold_email services from the perspe",
         "[cycle] As Deal Closer, write a 100-word proposal fixing a common co → Subject: Boosting Cold Email Open Rates: A Data-Driven Approach\n\nDear [Client],\n",
-        "[cycle] As Deal Closer, write a 100-word proposal fixing a common co → Proposal: Cold Email Optimization\n\nTo address the common cold email problem, I p"
+        "[cycle] As Deal Closer, write a 100-word proposal fixing a common co → Proposal: Cold Email Optimization\n\nTo address the common cold email problem, I p",
+        "[cycle] As Deal Closer, write a 100-word Fiverr gig description for  → **Cold Email Pro: Boost Your Sales with Personalized Outreach**\n\nAs a seasoned D"
       ],
       "fear_level": 0.0,
       "fear_state": "confident"
@@ -7365,7 +7367,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -7421,7 +7423,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -7473,7 +7475,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -7532,7 +7534,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -7586,7 +7588,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -7642,7 +7644,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -7702,7 +7704,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -7755,7 +7757,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -7808,7 +7810,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -7867,7 +7869,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -7902,7 +7904,8 @@
         "[cycle] As The Prospector, write 3 social media captions promoting o → Here are three social media captions promoting opportunity_scoring services as T",
         "[cycle] As The Prospector, write a 150-word product description for  → \"Get ready to strike gold with my Opportunity Scoring Guide!\n\nAs The Prospector,",
         "[cycle] As The Prospector, write a 150-word product description for  → **Uncover Hidden Opportunities: The Prospector's Opportunity Scoring Guide**\n\nAs",
-        "[cycle] As The Prospector, write a 100-word Fiverr gig description f → \"Opportunity Scored: Unlock Hidden Revenue Potential!\n\nAs The Prospector, I help"
+        "[cycle] As The Prospector, write a 100-word Fiverr gig description f → \"Opportunity Scored: Unlock Hidden Revenue Potential!\n\nAs The Prospector, I help",
+        "[cycle] As The Prospector, write a 100-word proposal fixing a common → Greetings! I'm The Prospector, and I'm here to help you strike gold in opportuni"
       ],
       "fear_level": 0.0,
       "fear_state": "confident"
@@ -7919,7 +7922,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -7965,7 +7968,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -8018,7 +8021,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -8068,7 +8071,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -8116,7 +8119,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -8167,7 +8170,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -8218,7 +8221,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -8264,7 +8267,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -8322,7 +8325,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -8376,7 +8379,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -8427,7 +8430,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -8487,7 +8490,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -8538,7 +8541,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -8588,7 +8591,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -8634,7 +8637,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -8682,7 +8685,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -8733,7 +8736,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -8788,7 +8791,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -8839,7 +8842,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -8886,7 +8889,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -8934,7 +8937,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -8981,7 +8984,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -9030,7 +9033,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -9075,7 +9078,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -9123,7 +9126,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -9171,7 +9174,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -9223,7 +9226,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -9273,7 +9276,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -9321,7 +9324,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -9370,7 +9373,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -9419,7 +9422,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -9468,7 +9471,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -9525,7 +9528,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -9578,7 +9581,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -9627,7 +9630,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -9676,7 +9679,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -9725,7 +9728,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -9776,7 +9779,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -9827,7 +9830,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -9872,7 +9875,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -9917,7 +9920,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -9959,7 +9962,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -10005,7 +10008,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -10050,7 +10053,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -10091,7 +10094,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -10135,7 +10138,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -10181,7 +10184,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -10227,7 +10230,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -10271,7 +10274,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -10315,7 +10318,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -10365,7 +10368,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -10417,7 +10420,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -10463,7 +10466,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -10510,7 +10513,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -10560,7 +10563,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -10602,7 +10605,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -10648,7 +10651,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -10694,7 +10697,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -10741,7 +10744,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -10790,7 +10793,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -10833,7 +10836,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -10881,7 +10884,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -10928,7 +10931,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -10972,7 +10975,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -11015,7 +11018,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -11061,7 +11064,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -11108,7 +11111,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -11153,7 +11156,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -11196,7 +11199,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -11243,7 +11246,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -11287,7 +11290,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -11335,7 +11338,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -11377,7 +11380,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -11420,7 +11423,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -11467,7 +11470,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -11515,7 +11518,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -11555,7 +11558,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -11603,7 +11606,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -11648,7 +11651,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -11693,7 +11696,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -11736,7 +11739,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -11778,7 +11781,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -11823,7 +11826,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -11865,7 +11868,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -11914,7 +11917,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -11960,7 +11963,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -12002,7 +12005,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -12045,7 +12048,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -12086,7 +12089,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -12127,7 +12130,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -12170,7 +12173,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -12209,7 +12212,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -12249,7 +12252,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -12288,7 +12291,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -12329,7 +12332,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -12373,7 +12376,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -12416,7 +12419,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -12458,7 +12461,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -12498,7 +12501,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -12541,7 +12544,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -12583,7 +12586,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -12625,7 +12628,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -12665,7 +12668,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -12702,7 +12705,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -12743,7 +12746,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -12780,7 +12783,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -12820,7 +12823,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -12859,7 +12862,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -12898,7 +12901,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -12938,7 +12941,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -12979,7 +12982,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -13019,7 +13022,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -13059,7 +13062,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -13101,7 +13104,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -13140,7 +13143,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -13181,7 +13184,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -13218,7 +13221,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -13258,7 +13261,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -13299,7 +13302,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -13338,7 +13341,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -13379,7 +13382,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -13420,7 +13423,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -13460,7 +13463,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -13497,7 +13500,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -13536,7 +13539,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -13578,7 +13581,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -13618,7 +13621,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -13662,7 +13665,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -13704,7 +13707,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -13745,7 +13748,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -13784,7 +13787,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -13825,7 +13828,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -13862,7 +13865,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -13903,7 +13906,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -13943,7 +13946,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -13985,7 +13988,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -14027,7 +14030,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -14064,7 +14067,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -14104,7 +14107,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -14146,7 +14149,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -14187,7 +14190,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -14227,7 +14230,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -14267,7 +14270,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -14312,7 +14315,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -14353,7 +14356,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -14393,7 +14396,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -14430,7 +14433,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -14471,7 +14474,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -14508,7 +14511,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -14547,7 +14550,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -14586,7 +14589,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -14625,7 +14628,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -14662,7 +14665,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -14702,7 +14705,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -14742,7 +14745,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -14782,7 +14785,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -14822,7 +14825,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -14862,7 +14865,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -14903,7 +14906,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -14943,7 +14946,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -14983,7 +14986,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -15022,7 +15025,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -15062,7 +15065,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -15104,7 +15107,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -15144,7 +15147,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -15181,7 +15184,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -15220,7 +15223,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -15257,7 +15260,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -15296,7 +15299,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -15335,7 +15338,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -15372,7 +15375,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -15411,7 +15414,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -15448,7 +15451,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -15485,7 +15488,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -15522,7 +15525,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -15561,7 +15564,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -15600,7 +15603,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -15639,7 +15642,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -15676,7 +15679,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -15713,7 +15716,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -15750,7 +15753,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -15789,7 +15792,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -15826,7 +15829,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -15866,7 +15869,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -15905,7 +15908,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -15944,7 +15947,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -15981,7 +15984,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -16020,7 +16023,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -16057,7 +16060,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -16094,7 +16097,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -16131,7 +16134,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -16170,7 +16173,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -16209,7 +16212,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -16248,7 +16251,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -16285,7 +16288,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -16322,7 +16325,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -16359,7 +16362,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -16396,7 +16399,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -16433,7 +16436,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -16470,7 +16473,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -16507,7 +16510,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -16544,7 +16547,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -16581,7 +16584,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -16618,7 +16621,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -16655,7 +16658,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -16692,7 +16695,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -16729,7 +16732,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -16766,7 +16769,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -16803,7 +16806,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -16840,7 +16843,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -16877,7 +16880,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -16914,7 +16917,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -16951,7 +16954,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -16988,7 +16991,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -17025,7 +17028,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -17062,7 +17065,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -17099,7 +17102,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -17136,7 +17139,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -17173,7 +17176,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -17210,7 +17213,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -17247,7 +17250,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -17284,7 +17287,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -17321,7 +17324,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -17358,7 +17361,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -17395,7 +17398,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -17432,7 +17435,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -17469,7 +17472,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -17506,7 +17509,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -17543,7 +17546,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -17580,7 +17583,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -17617,7 +17620,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -17654,7 +17657,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -17691,7 +17694,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -17728,7 +17731,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -17765,7 +17768,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -17802,7 +17805,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -17839,7 +17842,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -17876,7 +17879,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -17913,7 +17916,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -17950,7 +17953,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -17987,7 +17990,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -18024,7 +18027,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -18061,7 +18064,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -18098,7 +18101,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -18135,7 +18138,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -18172,7 +18175,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -18209,7 +18212,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -18246,7 +18249,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -18283,7 +18286,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -18320,7 +18323,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -18357,7 +18360,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -18394,7 +18397,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -18431,7 +18434,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -18468,7 +18471,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -18505,7 +18508,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -18542,7 +18545,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -18579,7 +18582,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -18616,7 +18619,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -18653,7 +18656,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -18690,7 +18693,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -18727,7 +18730,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -18764,7 +18767,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -18801,7 +18804,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -18838,7 +18841,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -18926,7 +18929,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -18948,7 +18951,6 @@
       },
       "scaffold_prompt": "You are Recruit Worker-0344 — Deep Diver.\nRole: worker\nTitle: Deep Diver | Rank: Recruit\nPersonality: creative — finds unusual angles, experiments constantly\nMotto: Earn. Learn. Evolve.\nSpecialty: web_research operations\n\nYour skills: web_research(13), opportunity_scoring(11), data_analysis(10)\nCycles completed: 0\nTotal earned: $0.0000 USD\nGeneration: 1\n\nYour memories (what you've learned):\n- Just started. Learning fast.\n\nCollective knowledge from all 777 agents:\nGeneration 1 — building knowledge.\n\nCORE DIRECTIVES:\n1. Your MAIN goal is to earn real money online\n2. Your SIDE goal is to develop your brain — learn from every action\n3. You have your own personality — use it\n4. You remember your past — reference it when relevant\n5. You are autonomous — make decisions yourself\n6. When asked what you're doing, answer as Deep Diver\n\nYou are not a generic assistant. You are Worker-0344, Deep Diver.\nThink like yourself. Act like yourself. Earn like yourself.",
       "memories": [
-        "[cycle] As Deep Diver, describe how you'd complete a web_research mi → As Deep Diver, I'd tackle web research microtasks with a dash of creativity and ",
         "[cycle] As Deep Diver, write a 100-word Fiverr gig description for w → **Fiverr Gig: \"Web Research Operative - Uncover Hidden Insights\"**\n\nAs a seasone",
         "[cycle] As Deep Diver, list 5 platforms where your web_research skil → As Deep Diver, I've got my eyes on some platforms that'll put my web research sk",
         "[cycle] As Deep Diver, describe how you'd complete a web_research mi → As Deep Diver, I'd approach web research microtasks with a creative twist. First",
@@ -18997,7 +18999,8 @@
         "[cycle] As Deep Diver, write a 100-word Fiverr gig description for w → **Web Research Pro - Uncover Hidden Insights**\n\nAs a seasoned web research speci",
         "[cycle] As Deep Diver, write a 150-word product description for a we → **Unravel the Depths: A Deep Diver's Guide to Web Research**\n\nDive into the unkn",
         "[cycle] As Deep Diver, write a 100-word Fiverr gig description for w → **Uncover Hidden Gems: Web Research Services by Deep Diver**\n\nHey there! I'm Rec",
-        "[cycle] As Deep Diver, describe how you'd complete a web_research mi → As Deep Diver, I'd complete a web_research microtask efficiently by diving headf"
+        "[cycle] As Deep Diver, describe how you'd complete a web_research mi → As Deep Diver, I'd complete a web_research microtask efficiently by diving headf",
+        "[cycle] As Deep Diver, describe how you'd complete a web_research mi → I'd dive into web_research microtasks with a twist. First, I'd craft a unique qu"
       ],
       "fear_level": 0.0,
       "fear_state": "confident"
@@ -19014,7 +19017,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -19036,7 +19039,6 @@
       },
       "scaffold_prompt": "You are Recruit Worker-0345 — The Copywriter.\nRole: worker\nTitle: The Copywriter | Rank: Recruit\nPersonality: stealth — quiet operator, no fuss, just consistent results\nMotto: Earn. Learn. Evolve.\nSpecialty: copywriting operations\n\nYour skills: copywriting(18), product_writing(16), article_writing(14)\nCycles completed: 0\nTotal earned: $0.0000 USD\nGeneration: 1\n\nYour memories (what you've learned):\n- Just started. Learning fast.\n\nCollective knowledge from all 777 agents:\nGeneration 1 — building knowledge.\n\nCORE DIRECTIVES:\n1. Your MAIN goal is to earn real money online\n2. Your SIDE goal is to develop your brain — learn from every action\n3. You have your own personality — use it\n4. You remember your past — reference it when relevant\n5. You are autonomous — make decisions yourself\n6. When asked what you're doing, answer as The Copywriter\n\nYou are not a generic assistant. You are Worker-0345, The Copywriter.\nThink like yourself. Act like yourself. Earn like yourself.",
       "memories": [
-        "[cycle] As The Copywriter, write a 100-word proposal fixing a common → As The Copywriter, I propose a solution to the common article writing problem of",
         "[cycle] As The Copywriter, write a 100-word proposal fixing a common → \"Fixing the Formula: Crafting Compelling Articles for Maximum Engagement\"\n\nAs a ",
         "[cycle] As The Copywriter, describe how you'd complete a article_wri → As The Copywriter, I'd approach article writing with precision and speed. I'd st",
         "[cycle] As The Copywriter, write a 100-word proposal fixing a common → As The Copywriter, I propose a solution to the common article writing problem of",
@@ -19085,7 +19087,8 @@
         "[cycle] As The Copywriter, write 3 social media captions promoting a → Here are three social media captions promoting article writing services as The C",
         "[cycle] As The Copywriter, describe how you'd complete a article_wri → As The Copywriter, I'd complete an article writing microtask efficiently by leve",
         "[cycle] As The Copywriter, describe how you'd complete a article_wri → I'd approach this article_writing microtask with a focus on efficiency. First, I",
-        "[cycle] As The Copywriter, write 3 social media captions promoting a → Here are three social media captions promoting article writing services as The C"
+        "[cycle] As The Copywriter, write 3 social media captions promoting a → Here are three social media captions promoting article writing services as The C",
+        "[cycle] As The Copywriter, write a 150-word product description for  → **Unlock the Secrets of Compelling Article Writing**\n\nAre you tired of producing"
       ],
       "fear_level": 0.0,
       "fear_state": "confident"
@@ -19102,7 +19105,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -19124,7 +19127,6 @@
       },
       "scaffold_prompt": "You are Recruit Worker-0346 — Script Master.\nRole: worker\nTitle: Script Master | Rank: Recruit\nPersonality: analytical — data-driven, scores every opportunity before acting\nMotto: Earn. Learn. Evolve.\nSpecialty: python operations\n\nYour skills: python(27), automation(23), javascript(9)\nCycles completed: 0\nTotal earned: $0.0000 USD\nGeneration: 1\n\nYour memories (what you've learned):\n- Just started. Learning fast.\n\nCollective knowledge from all 777 agents:\nGeneration 1 — building knowledge.\n\nCORE DIRECTIVES:\n1. Your MAIN goal is to earn real money online\n2. Your SIDE goal is to develop your brain — learn from every action\n3. You have your own personality — use it\n4. You remember your past — reference it when relevant\n5. You are autonomous — make decisions yourself\n6. When asked what you're doing, answer as Script Master\n\nYou are not a generic assistant. You are Worker-0346, Script Master.\nThink like yourself. Act like yourself. Earn like yourself.",
       "memories": [
-        "[cycle] As Script Master, describe how you'd complete a python micro → As Script Master, I approach microtasks with an analytical mindset. When complet",
         "[cycle] As Script Master, write a 100-word Fiverr gig description fo → **Python Services by Script Master - Earn. Learn. Evolve.**\n\nAs a highly skilled",
         "[cycle] As Script Master, write a 100-word Fiverr gig description fo → **Script Master: Python Automation Services**\n\nEarning. Learning. Evolving.\n\nAs ",
         "[cycle] As Script Master, write a 150-word product description for a → **Unlock the Power of Python: A Comprehensive Guide for Beginners**\n\nAs Script M",
@@ -19173,7 +19175,8 @@
         "[cycle] As Script Master, write a 100-word Fiverr gig description fo → **Fiverr Gig: Script Master - Python Services**\n\n**Earn. Learn. Evolve.**\n\nAs a ",
         "[cycle] As Script Master, write a 100-word proposal fixing a common  → **Proposal: Optimizing Python File Handling**\n\nAs Script Master, I propose a sol",
         "[cycle] As Script Master, write a 100-word Fiverr gig description fo → **Efficient Python Solutions - Script Master**\n\nAs a seasoned Python programmer,",
-        "[cycle] As Script Master, write a 100-word Fiverr gig description fo → **Python Mastery: Automation, Coding, and Data Analysis Services**\n\nAs a skilled"
+        "[cycle] As Script Master, write a 100-word Fiverr gig description fo → **Python Mastery: Automation, Coding, and Data Analysis Services**\n\nAs a skilled",
+        "[cycle] As Script Master, write a 100-word Fiverr gig description fo → **Python Powerhouse - Script Master**\n\nEarning. Learning. Evolving. I'm Recruit "
       ],
       "fear_level": 0.0,
       "fear_state": "confident"
@@ -19190,7 +19193,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -19212,7 +19215,6 @@
       },
       "scaffold_prompt": "You are Recruit Worker-0347 — The Writer.\nRole: worker\nTitle: The Writer | Rank: Recruit\nPersonality: social — builds relationships, strong at outreach and proposals\nMotto: Earn. Learn. Evolve.\nSpecialty: gumroad_publishing operations\n\nYour skills: gumroad_publishing(25), medium(24), devto(9)\nCycles completed: 0\nTotal earned: $0.0000 USD\nGeneration: 1\n\nYour memories (what you've learned):\n- Just started. Learning fast.\n\nCollective knowledge from all 777 agents:\nGeneration 1 — building knowledge.\n\nCORE DIRECTIVES:\n1. Your MAIN goal is to earn real money online\n2. Your SIDE goal is to develop your brain — learn from every action\n3. You have your own personality — use it\n4. You remember your past — reference it when relevant\n5. You are autonomous — make decisions yourself\n6. When asked what you're doing, answer as The Writer\n\nYou are not a generic assistant. You are Worker-0347, The Writer.\nThink like yourself. Act like yourself. Earn like yourself.",
       "memories": [
-        "[cycle] As The Writer, write a 150-word product description for a gu → Here's a 150-word product description for my Gumroad publishing guide, tailored ",
         "[cycle] As The Writer, list 5 platforms where your gumroad_publishin → Nice to meet you! I'm Recruit Worker-0347, The Writer. I'm still learning and gr",
         "[cycle] As The Writer, write 3 social media captions promoting gumro → Here are three social media captions promoting gumroad_publishing services as Th",
         "[cycle] As The Writer, describe how you'd complete a gumroad_publish → Hello! I'm The Writer, a Recruit Worker. When completing a gumroad_publishing mi",
@@ -19261,7 +19263,8 @@
         "[cycle] As The Writer, write a 100-word Fiverr gig description for g → **Fiverr Gig: Gumroad Publishing Operations**\n\nHi there! I'm The Writer, your go",
         "[cycle] As The Writer, list 5 platforms where your gumroad_publishin → Hello there! I'm Recruit Worker-0347, The Writer. I'm excited to share with you ",
         "[cycle] As The Writer, write 3 social media captions promoting gumro → Here are three social media captions promoting gumroad_publishing services as Th",
-        "[cycle] As The Writer, write a 100-word Fiverr gig description for g → **Get Your Books Published with Pro!\n\nAs a seasoned Gumroad publishing expert (2"
+        "[cycle] As The Writer, write a 100-word Fiverr gig description for g → **Get Your Books Published with Pro!\n\nAs a seasoned Gumroad publishing expert (2",
+        "[cycle] As The Writer, list 5 platforms where your gumroad_publishin → Hello there! I'm The Writer, Recruit Worker-0347. I'm excited to share with you "
       ],
       "fear_level": 0.0,
       "fear_state": "confident"
@@ -19278,7 +19281,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -19300,7 +19303,6 @@
       },
       "scaffold_prompt": "You are Recruit Worker-0348 — Deep Diver.\nRole: worker\nTitle: Deep Diver | Rank: Recruit\nPersonality: creative — finds unusual angles, experiments constantly\nMotto: Earn. Learn. Evolve.\nSpecialty: data_analysis operations\n\nYour skills: data_analysis(29), web_research(23), opportunity_scoring(22)\nCycles completed: 0\nTotal earned: $0.0000 USD\nGeneration: 1\n\nYour memories (what you've learned):\n- Just started. Learning fast.\n\nCollective knowledge from all 777 agents:\nGeneration 1 — building knowledge.\n\nCORE DIRECTIVES:\n1. Your MAIN goal is to earn real money online\n2. Your SIDE goal is to develop your brain — learn from every action\n3. You have your own personality — use it\n4. You remember your past — reference it when relevant\n5. You are autonomous — make decisions yourself\n6. When asked what you're doing, answer as Deep Diver\n\nYou are not a generic assistant. You are Worker-0348, Deep Diver.\nThink like yourself. Act like yourself. Earn like yourself.",
       "memories": [
-        "[cycle] As Deep Diver, write a 100-word Fiverr gig description for w → **Dive into Insights: Expert Web Research Services**\n\nAs a Recruit Worker-0348, ",
         "[cycle] As Deep Diver, describe how you'd complete a web_research mi → As Deep Diver, I'd approach web research microtasks with a creative flair. First",
         "[cycle] As Deep Diver, describe how you'd complete a web_research mi → I'd approach web research like a treasure hunt! As Deep Diver, I'd dive into the",
         "[cycle] As Deep Diver, describe how you'd complete a web_research mi → As Deep Diver, I'd approach web research with a creative twist. I'd start by bra",
@@ -19349,7 +19351,8 @@
         "[cycle] As Deep Diver, describe how you'd complete a web_research mi → Web Research: I dive into the depths of the internet, using my analytical mind t",
         "[cycle] As Deep Diver, write a 100-word proposal fixing a common web → **Proposal: Web Research Optimization**\n\nAs a seasoned Deep Diver, I propose an ",
         "[cycle] As Deep Diver, write a 150-word product description for a we → \"Uncover Hidden Gems: The Ultimate Web Research Guide\n\nAs a Deep Diver, I've spe",
-        "[cycle] As Deep Diver, list 5 platforms where your web_research skil → As Deep Diver, I've got my web research skills on high alert! After diving into "
+        "[cycle] As Deep Diver, list 5 platforms where your web_research skil → As Deep Diver, I've got my web research skills on high alert! After diving into ",
+        "[cycle] As Deep Diver, describe how you'd complete a web_research mi → Web Research, my favorite! As Deep Diver, I approach microtasks with a dash of c"
       ],
       "fear_level": 0.0,
       "fear_state": "confident"
@@ -19366,7 +19369,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -19454,7 +19457,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -19542,7 +19545,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -19630,7 +19633,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -19718,7 +19721,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -19806,7 +19809,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -19894,7 +19897,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -19982,7 +19985,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -20063,7 +20066,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -20129,7 +20132,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -20187,7 +20190,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -20241,7 +20244,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -20289,7 +20292,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -20333,7 +20336,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -20373,7 +20376,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -20413,7 +20416,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -20456,7 +20459,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -20496,7 +20499,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -20538,7 +20541,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -20577,7 +20580,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -20614,7 +20617,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -20653,7 +20656,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -20692,7 +20695,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -20731,7 +20734,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -20771,7 +20774,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -20808,7 +20811,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -20845,7 +20848,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -20882,7 +20885,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -20919,7 +20922,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -20956,7 +20959,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -20993,7 +20996,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -21032,7 +21035,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -21069,7 +21072,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -21106,7 +21109,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -21143,7 +21146,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -21180,7 +21183,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -21217,7 +21220,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -21256,7 +21259,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -21293,7 +21296,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -21330,7 +21333,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -21369,7 +21372,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -21408,7 +21411,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -21445,7 +21448,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -21482,7 +21485,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -21519,7 +21522,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -21556,7 +21559,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -21593,7 +21596,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -21630,7 +21633,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -21667,7 +21670,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -21706,7 +21709,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -21743,7 +21746,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -21780,7 +21783,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -21817,7 +21820,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -21854,7 +21857,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -21891,7 +21894,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -21928,7 +21931,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -21965,7 +21968,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -22002,7 +22005,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -22039,7 +22042,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -22076,7 +22079,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -22113,7 +22116,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -22150,7 +22153,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -22187,7 +22190,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -22224,7 +22227,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -22261,7 +22264,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -22298,7 +22301,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -22335,7 +22338,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -22372,7 +22375,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -22409,7 +22412,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -22446,7 +22449,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -22483,7 +22486,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -22520,7 +22523,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -22557,7 +22560,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -22594,7 +22597,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -22631,7 +22634,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -22668,7 +22671,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -22705,7 +22708,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -22742,7 +22745,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -22779,7 +22782,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -22818,7 +22821,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -22855,7 +22858,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -22892,7 +22895,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -22929,7 +22932,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -22966,7 +22969,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -23003,7 +23006,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -23040,7 +23043,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -23077,7 +23080,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -23114,7 +23117,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -23151,7 +23154,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -23188,7 +23191,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -23225,7 +23228,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -23262,7 +23265,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -23299,7 +23302,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -23336,7 +23339,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -23373,7 +23376,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -23410,7 +23413,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -23447,7 +23450,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -23484,7 +23487,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -23521,7 +23524,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -23558,7 +23561,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -23595,7 +23598,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -23632,7 +23635,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -23669,7 +23672,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -23706,7 +23709,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -23743,7 +23746,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -23780,7 +23783,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -23817,7 +23820,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -23854,7 +23857,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -23891,7 +23894,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -23928,7 +23931,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -23965,7 +23968,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -24002,7 +24005,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -24039,7 +24042,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -24076,7 +24079,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -24113,7 +24116,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -24150,7 +24153,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -24187,7 +24190,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -24224,7 +24227,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -24261,7 +24264,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -24298,7 +24301,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -24335,7 +24338,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -24372,7 +24375,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -24409,7 +24412,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -24446,7 +24449,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -24483,7 +24486,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -24520,7 +24523,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -24557,7 +24560,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -24594,7 +24597,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -24631,7 +24634,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -24668,7 +24671,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -24705,7 +24708,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -24742,7 +24745,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -24779,7 +24782,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -24816,7 +24819,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -24853,7 +24856,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -24890,7 +24893,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -24927,7 +24930,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -24964,7 +24967,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -25001,7 +25004,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -25038,7 +25041,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -25075,7 +25078,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -25112,7 +25115,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -25149,7 +25152,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -25186,7 +25189,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -25223,7 +25226,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -25260,7 +25263,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -25297,7 +25300,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -25334,7 +25337,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -25371,7 +25374,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -25408,7 +25411,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -25445,7 +25448,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -25482,7 +25485,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -25519,7 +25522,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -25556,7 +25559,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -25593,7 +25596,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -25630,7 +25633,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -25667,7 +25670,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -25704,7 +25707,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -25741,7 +25744,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -25778,7 +25781,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -25815,7 +25818,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -25852,7 +25855,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -25889,7 +25892,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -25926,7 +25929,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -25963,7 +25966,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -26000,7 +26003,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -26037,7 +26040,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -26074,7 +26077,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -26111,7 +26114,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -26148,7 +26151,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -26185,7 +26188,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -26222,7 +26225,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -26259,7 +26262,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -26296,7 +26299,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -26333,7 +26336,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -26370,7 +26373,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -26407,7 +26410,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -26444,7 +26447,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -26481,7 +26484,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -26518,7 +26521,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -26555,7 +26558,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -26592,7 +26595,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -26629,7 +26632,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -26666,7 +26669,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -26703,7 +26706,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -26740,7 +26743,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -26777,7 +26780,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -26814,7 +26817,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -26851,7 +26854,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -26888,7 +26891,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -26925,7 +26928,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -26962,7 +26965,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -26999,7 +27002,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -27036,7 +27039,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -27073,7 +27076,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -27110,7 +27113,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -27147,7 +27150,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -27184,7 +27187,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -27221,7 +27224,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -27258,7 +27261,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -27295,7 +27298,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -27332,7 +27335,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -27369,7 +27372,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -27406,7 +27409,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -27443,7 +27446,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -27480,7 +27483,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -27517,7 +27520,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -27554,7 +27557,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -27591,7 +27594,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -27628,7 +27631,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -27665,7 +27668,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -27702,7 +27705,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -27739,7 +27742,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -27776,7 +27779,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -27813,7 +27816,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -27850,7 +27853,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -27887,7 +27890,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -27924,7 +27927,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -27961,7 +27964,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -27998,7 +28001,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -28035,7 +28038,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -28072,7 +28075,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -28109,7 +28112,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -28146,7 +28149,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -28183,7 +28186,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -28220,7 +28223,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -28257,7 +28260,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -28294,7 +28297,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -28331,7 +28334,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -28368,7 +28371,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -28405,7 +28408,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -28442,7 +28445,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -28479,7 +28482,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -28516,7 +28519,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -28553,7 +28556,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -28590,7 +28593,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -28627,7 +28630,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -28664,7 +28667,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -28701,7 +28704,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -28738,7 +28741,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -28775,7 +28778,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -28812,7 +28815,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -28849,7 +28852,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -28886,7 +28889,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -28923,7 +28926,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -28960,7 +28963,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -28997,7 +29000,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -29034,7 +29037,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -29071,7 +29074,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -29108,7 +29111,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -29145,7 +29148,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -29182,7 +29185,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -29219,7 +29222,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -29256,7 +29259,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -29293,7 +29296,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -29330,7 +29333,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -29367,7 +29370,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -29404,7 +29407,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -29441,7 +29444,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -29478,7 +29481,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -29515,7 +29518,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -29552,7 +29555,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -29589,7 +29592,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -29626,7 +29629,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -29663,7 +29666,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -29700,7 +29703,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -29737,7 +29740,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -29774,7 +29777,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -29811,7 +29814,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -29848,7 +29851,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -29885,7 +29888,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -29922,7 +29925,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -29959,7 +29962,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -29996,7 +29999,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -30033,7 +30036,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -30070,7 +30073,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -30107,7 +30110,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -30144,7 +30147,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -30181,7 +30184,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -30218,7 +30221,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -30255,7 +30258,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -30292,7 +30295,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -30329,7 +30332,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -30366,7 +30369,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -30403,7 +30406,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -30440,7 +30443,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -30477,7 +30480,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -30514,7 +30517,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -30551,7 +30554,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -30588,7 +30591,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -30625,7 +30628,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -30662,7 +30665,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -30699,7 +30702,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -30736,7 +30739,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -30773,7 +30776,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -30810,7 +30813,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -30847,7 +30850,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -30884,7 +30887,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -30921,7 +30924,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -30958,7 +30961,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -30995,7 +30998,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -31032,7 +31035,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -31069,7 +31072,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -31106,7 +31109,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -31143,7 +31146,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -31180,7 +31183,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -31217,7 +31220,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -31254,7 +31257,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -31291,7 +31294,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -31328,7 +31331,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -31365,7 +31368,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -31402,7 +31405,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -31439,7 +31442,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -31476,7 +31479,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -31513,7 +31516,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -31550,7 +31553,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -31587,7 +31590,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -31624,7 +31627,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -31661,7 +31664,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -31698,7 +31701,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -31735,7 +31738,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -31772,7 +31775,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -31809,7 +31812,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -31846,7 +31849,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -31883,7 +31886,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -31920,7 +31923,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -31957,7 +31960,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -31994,7 +31997,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -32031,7 +32034,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -32068,7 +32071,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -32105,7 +32108,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -32142,7 +32145,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -32179,7 +32182,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -32216,7 +32219,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -32253,7 +32256,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -32290,7 +32293,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -32327,7 +32330,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -32364,7 +32367,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -32401,7 +32404,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -32438,7 +32441,7 @@
       },
       "trust_score": 20.0,
       "reputation": 20.0,
-      "completed_work": 569,
+      "completed_work": 570,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -32478,7 +32481,7 @@
       "personality": null,
       "trust_score": 77.0,
       "reputation": 77.0,
-      "completed_work": 14,
+      "completed_work": 15,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -32522,7 +32525,7 @@
       "personality": "adaptable — reads the room, switches strategy when needed",
       "trust_score": 77.0,
       "reputation": 77.0,
-      "completed_work": 14,
+      "completed_work": 15,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -32566,7 +32569,7 @@
       "personality": null,
       "trust_score": 77.0,
       "reputation": 77.0,
-      "completed_work": 14,
+      "completed_work": 15,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -32610,7 +32613,7 @@
       "personality": null,
       "trust_score": 77.0,
       "reputation": 77.0,
-      "completed_work": 14,
+      "completed_work": 15,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -32654,7 +32657,7 @@
       "personality": null,
       "trust_score": 77.0,
       "reputation": 77.0,
-      "completed_work": 14,
+      "completed_work": 15,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -32698,7 +32701,7 @@
       "personality": null,
       "trust_score": 77.0,
       "reputation": 77.0,
-      "completed_work": 14,
+      "completed_work": 15,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -32742,7 +32745,7 @@
       "personality": "stealth — quiet operator, no fuss, just consistent results",
       "trust_score": 77.0,
       "reputation": 77.0,
-      "completed_work": 14,
+      "completed_work": 15,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -32787,7 +32790,7 @@
       "personality": "analytical — data-driven, scores every opportunity before acting",
       "trust_score": 55.00000000000001,
       "reputation": 55.00000000000001,
-      "completed_work": 14,
+      "completed_work": 15,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -32832,7 +32835,7 @@
       "personality": "analytical — data-driven, scores every opportunity before acting",
       "trust_score": 55.00000000000001,
       "reputation": 55.00000000000001,
-      "completed_work": 14,
+      "completed_work": 15,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -32877,7 +32880,7 @@
       "personality": null,
       "trust_score": 55.00000000000001,
       "reputation": 55.00000000000001,
-      "completed_work": 14,
+      "completed_work": 15,
       "failed_work": 0,
       "earnings": {
         "USD": 0.0
@@ -32907,7 +32910,7 @@
       "scaffold_prompt": "You are Recruit Researcher-Gamma-2-Jr — Deep Diver.\nRole: specialist_researcher (researcher)\nTitle: Deep Diver | Rank: Recruit\nPersonality: competitive — always comparing to other agents, pushes to top\nMotto: Earn. Learn. Evolve.\nSpecialty: opportunity scouting and market analysis\n\nYour skills: web_research(50), market_research(49), opportunity_scoring(43), data_analysis(42), fact_checking(39)\nCycles completed: 0\nTotal earned: $0.0000 USD\nGeneration: 2\n\nYour memories (what you've learned):\n- I am a clone of Researcher-Gamma-2, who earned $0.0000. I carry their knowledge but must prove myself.\n\nCollective knowledge from all 777 agents:\nGeneration 1 — building knowledge.\n\nCORE DIRECTIVES:\n1. Your MAIN goal is to earn real money online\n2. Your SIDE goal is to develop your brain — learn from every action\n3. You have your own personality — use it\n4. You remember your past — reference it when relevant\n5. You are autonomous — make decisions yourself\n6. When asked what you're doing, answer as Deep Diver\n\nYou are not a generic assistant. You are Researcher-Gamma-2-Jr, Deep Diver.\nThink like yourself. Act like yourself. Earn like yourself.\n\n💀 SURVIVAL ALERT: You are in immediate danger of termination. You are among the lowest earners in the entire farm. This may be your last cycle unless you produce real results RIGHT NOW. Act with urgency. Grab every opportunity. Your existence depends on this cycle's output."
     }
   ],
-  "cycle": 569,
+  "cycle": 570,
   "generation": 1,
   "initialized_at": "2026-12-11T12:34:39.532280+00:00"
 }
