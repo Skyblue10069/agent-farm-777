@@ -19160,3 +19160,34 @@
 2026-12-14 00:53:38,578 [INFO] 💀 Researcher-Gamma-2-II (The Scout) terminated — $0.0000
 2026-12-14 00:53:38,578 [INFO] 🧬 Evolution complete: 10 cloned, 10 killed, 777 alive
 2026-12-14 00:53:38,578 [INFO] 🧬 Evolution: {'cloned': [{'parent': 'Lead-Alpha', 'clone_name': 'Lead-Alpha-Next', 'earned': 0.0}, {'parent': 'Lead-Beta', 'clone_name': 'Lead-Beta-Evo', 'earned': 0.0}, {'parent': 'Lead-Gamma', 'clone_name': 'Lead-Gamma-II', 'earned': 0.0}, {'parent': 'Lead-Delta', 'clone_name': 'Lead-Delta-X', 'earned': 0.0}, {'parent': 'Lead-Echo', 'clone_name': 'Lead-Echo-2.0', 'earned': 0.0}, {'parent': 'Lead-Foxtrot', 'clone_name': 'Lead-Foxtrot-2.0', 'earned': 0.0}, {'parent': 'Lead-Zeta', 'clone_name': 'Lead-Zeta-Evo', 'earned': 0.0}, {'parent': 'Researcher-Alpha-0', 'clone_name': 'Researcher-Alpha-0-Neo', 'earned': 0.0}, {'parent': 'Researcher-Beta-1', 'clone_name': 'Researcher-Beta-1-Evo', 'earned': 0.0}, {'parent': 'Researcher-Gamma-2', 'clone_name': 'Researcher-Gamma-2-Prime', 'earned': 0.0}], 'killed': [{'name': 'Lead-Alpha-Evo', 'earned': 0.0}, {'name': 'Lead-Beta-Jr', 'earned': 0.0}, {'name': 'Lead-Gamma-2.0', 'earned': 0.0}, {'name': 'Lead-Delta-2.0', 'earned': 0.0}, {'name': 'Lead-Echo-Prime', 'earned': 0.0}, {'name': 'Lead-Foxtrot-2.0', 'earned': 0.0}, {'name': 'Lead-Zeta-Jr', 'earned': 0.0}, {'name': 'Researcher-Alpha-0-Jr', 'earned': 0.0}, {'name': 'Researcher-Beta-1-Evo', 'earned': 0.0}, {'name': 'Researcher-Gamma-2-II', 'earned': 0.0}], 'total_after': 777, 'at': '2026-12-14T00:53:38.578818+00:00'}
+2026-12-14 00:55:44,110 [INFO] === Starting parallel run: 777 agents, cycle 586 ===
+2026-12-14 00:55:46,543 [INFO] [4743cef76fee] Browser started
+2026-12-14 00:55:46,625 [INFO] [a0701140c731] Browser started
+2026-12-14 00:55:46,885 [INFO] [4a9979d09cf1] Browser started
+2026-12-14 00:55:47,066 [INFO] [9d150d9f0a13] Browser started
+2026-12-14 00:55:47,177 [INFO] [51b341d811eb] Browser started
+2026-12-14 00:55:47,203 [INFO] [b3554c5d14eb] Browser started
+2026-12-14 00:55:47,273 [INFO] [b3e5382a0183] Browser started
+2026-12-14 00:57:44,501 [INFO] Progress: 50/777 agents done, $0.0000 earned
+2026-12-14 00:57:44,737 [INFO] Progress: 100/777 agents done, $0.0000 earned
+2026-12-14 00:57:45,141 [INFO] Progress: 150/777 agents done, $0.0000 earned
+2026-12-14 00:57:45,623 [INFO] Progress: 200/777 agents done, $0.0000 earned
+2026-12-14 00:57:45,747 [INFO] Progress: 250/777 agents done, $0.0000 earned
+2026-12-14 00:57:45,860 [INFO] Progress: 300/777 agents done, $0.0000 earned
+2026-12-14 00:57:45,936 [INFO] Progress: 350/777 agents done, $0.0000 earned
+2026-12-14 00:57:47,435 [INFO] Progress: 400/777 agents done, $0.0000 earned
+2026-12-14 00:57:47,723 [INFO] [9595451de004] Browser started
+2026-12-14 00:57:48,676 [INFO] [ac1eaa951685] Browser started
+2026-12-14 00:57:48,847 [INFO] [a64f5d053ee2] Browser started
+2026-12-14 00:57:49,062 [INFO] [d4c39952ae47] Browser started
+2026-12-14 00:57:49,413 [INFO] [97622d9e41b6] Browser started
+2026-12-14 00:57:49,476 [INFO] [062513b9a71a] Browser started
+2026-12-14 00:57:49,564 [INFO] [51e209c26aef] Browser started
+2026-12-14 00:59:44,573 [INFO] Progress: 450/777 agents done, $0.0000 earned
+2026-12-14 00:59:44,823 [INFO] Progress: 500/777 agents done, $0.0000 earned
+2026-12-14 00:59:45,177 [INFO] Progress: 550/777 agents done, $0.0000 earned
+2026-12-14 00:59:45,736 [INFO] Progress: 600/777 agents done, $0.0000 earned
+2026-12-14 00:59:45,890 [INFO] Progress: 650/777 agents done, $0.0000 earned
+2026-12-14 00:59:46,079 [INFO] Progress: 700/777 agents done, $0.0000 earned
+2026-12-14 00:59:46,170 [INFO] Progress: 750/777 agents done, $0.0000 earned
+2026-12-14 00:59:46,910 [INFO] === All 777 agents done. Total earned: $0.0000 ===
