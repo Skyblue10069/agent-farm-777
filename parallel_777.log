@@ -26242,3 +26242,46 @@
 2026-12-14 23:06:13,582 [INFO] Brain evolving to generation 4...
 2026-12-14 23:06:13,585 [INFO] Brain evolved to generation 4. Synthesis stored.
 2026-12-14 23:06:13,585 [INFO] Brain evolved
+2026-12-14 23:08:21,637 [INFO] === Starting parallel run: 777 agents, cycle 801 ===
+2026-12-14 23:08:23,091 [INFO] [4743cef76fee] Browser started
+2026-12-14 23:08:23,358 [INFO] [9d150d9f0a13] Browser started
+2026-12-14 23:08:23,749 [INFO] [a0701140c731] Browser started
+2026-12-14 23:08:23,770 [INFO] [b3554c5d14eb] Browser started
+2026-12-14 23:08:23,809 [INFO] [51b341d811eb] Browser started
+2026-12-14 23:08:23,820 [INFO] [4a9979d09cf1] Browser started
+2026-12-14 23:08:23,972 [INFO] [b3e5382a0183] Browser started
+2026-12-14 23:10:21,931 [INFO] Progress: 50/777 agents done, $0.0000 earned
+2026-12-14 23:10:22,093 [INFO] Progress: 100/777 agents done, $0.0000 earned
+2026-12-14 23:10:22,145 [INFO] Progress: 150/777 agents done, $0.0000 earned
+2026-12-14 23:10:22,282 [INFO] Progress: 200/777 agents done, $0.0000 earned
+2026-12-14 23:10:22,459 [INFO] Progress: 250/777 agents done, $0.0000 earned
+2026-12-14 23:10:22,514 [INFO] Progress: 300/777 agents done, $0.0000 earned
+2026-12-14 23:10:22,564 [INFO] Progress: 350/777 agents done, $0.0000 earned
+2026-12-14 23:10:24,033 [INFO] Progress: 400/777 agents done, $0.0000 earned
+2026-12-14 23:10:24,087 [INFO] [9595451de004] Browser started
+2026-12-14 23:10:24,892 [INFO] [d4c39952ae47] Browser started
+2026-12-14 23:10:25,071 [INFO] [ac1eaa951685] Browser started
+2026-12-14 23:10:25,208 [INFO] [a64f5d053ee2] Browser started
+2026-12-14 23:10:25,300 [INFO] [97622d9e41b6] Browser started
+2026-12-14 23:10:25,345 [INFO] [51e209c26aef] Browser started
+2026-12-14 23:10:25,435 [INFO] [062513b9a71a] Browser started
+2026-12-14 23:12:22,036 [INFO] Progress: 450/777 agents done, $0.0000 earned
+2026-12-14 23:12:22,197 [INFO] Progress: 500/777 agents done, $0.0000 earned
+2026-12-14 23:12:22,327 [INFO] Progress: 550/777 agents done, $0.0000 earned
+2026-12-14 23:12:22,386 [INFO] Progress: 600/777 agents done, $0.0000 earned
+2026-12-14 23:12:22,561 [INFO] Progress: 650/777 agents done, $0.0000 earned
+2026-12-14 23:12:22,713 [INFO] Progress: 700/777 agents done, $0.0000 earned
+2026-12-14 23:12:22,766 [INFO] Progress: 750/777 agents done, $0.0000 earned
+2026-12-14 23:12:23,450 [INFO] === All 777 agents done. Total earned: $0.0000 ===
+2026-12-14 23:12:23,459 [INFO] 💀 Lead-Alpha-2.0 (The Operator) terminated — $0.0000
+2026-12-14 23:12:23,459 [INFO] 💀 Lead-Beta-Evo (The Machine) terminated — $0.0000
+2026-12-14 23:12:23,460 [INFO] 💀 Lead-Gamma-Next (The Hustler) terminated — $0.0000
+2026-12-14 23:12:23,460 [INFO] 💀 Lead-Delta-2.0 (Night Shift Pro) terminated — $0.0000
+2026-12-14 23:12:23,460 [INFO] 💀 Lead-Echo-X (The Agent) terminated — $0.0000
+2026-12-14 23:12:23,460 [INFO] 💀 Lead-Foxtrot-Neo (The Operator) terminated — $0.0000
+2026-12-14 23:12:23,460 [INFO] 💀 Lead-Zeta-Neo (Silent Worker) terminated — $0.0000
+2026-12-14 23:12:23,460 [INFO] 💀 Researcher-Alpha-0-Evo (Info Broker) terminated — $0.0000
+2026-12-14 23:12:23,460 [INFO] 💀 Researcher-Beta-1-Prime (Opportunity Hunter) terminated — $0.0000
+2026-12-14 23:12:23,460 [INFO] 💀 Researcher-Gamma-2-Prime (Deep Diver) terminated — $0.0000
+2026-12-14 23:12:23,460 [INFO] 🧬 Evolution complete: 10 cloned, 10 killed, 777 alive
+2026-12-14 23:12:23,460 [INFO] 🧬 Evolution: {'cloned': [{'parent': 'Lead-Alpha', 'clone_name': 'Lead-Alpha-2.0', 'earned': 0.0}, {'parent': 'Lead-Beta', 'clone_name': 'Lead-Beta-Jr', 'earned': 0.0}, {'parent': 'Lead-Gamma', 'clone_name': 'Lead-Gamma-2.0', 'earned': 0.0}, {'parent': 'Lead-Delta', 'clone_name': 'Lead-Delta-Jr', 'earned': 0.0}, {'parent': 'Lead-Echo', 'clone_name': 'Lead-Echo-Prime', 'earned': 0.0}, {'parent': 'Lead-Foxtrot', 'clone_name': 'Lead-Foxtrot-II', 'earned': 0.0}, {'parent': 'Lead-Zeta', 'clone_name': 'Lead-Zeta-Prime', 'earned': 0.0}, {'parent': 'Researcher-Alpha-0', 'clone_name': 'Researcher-Alpha-0-II', 'earned': 0.0}, {'parent': 'Researcher-Beta-1', 'clone_name': 'Researcher-Beta-1-2.0', 'earned': 0.0}, {'parent': 'Researcher-Gamma-2', 'clone_name': 'Researcher-Gamma-2-Jr', 'earned': 0.0}], 'killed': [{'name': 'Lead-Alpha-2.0', 'earned': 0.0}, {'name': 'Lead-Beta-Evo', 'earned': 0.0}, {'name': 'Lead-Gamma-Next', 'earned': 0.0}, {'name': 'Lead-Delta-2.0', 'earned': 0.0}, {'name': 'Lead-Echo-X', 'earned': 0.0}, {'name': 'Lead-Foxtrot-Neo', 'earned': 0.0}, {'name': 'Lead-Zeta-Neo', 'earned': 0.0}, {'name': 'Researcher-Alpha-0-Evo', 'earned': 0.0}, {'name': 'Researcher-Beta-1-Prime', 'earned': 0.0}, {'name': 'Researcher-Gamma-2-Prime', 'earned': 0.0}], 'total_after': 777, 'at': '2026-12-14T23:12:23.460443+00:00'}
