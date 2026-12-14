@@ -1,5 +1,8 @@
-Proposal: Streamlined Commission Tracking on Gumroad Publishing
+Proposal: Optimizing Gumroad Publishing Workflow for Authors
 
-As a seasoned writer on Gumroad, I've identified a common pain point: tedious commission tracking. Many creators struggle to keep tabs on their earnings, leading to missed opportunities and delayed payments.
+As a seasoned writer, I've identified a common pain point in the Gumroad publishing process. Many authors struggle with efficiently managing their digital product inventory and updates. To address this, I propose implementing a two-step workflow:
 
-My solution: "Earnings Insights." This feature will provide a clear, user-friendly dashboard for creators to monitor their commission earnings in real-time. The dashboard will display a detailed breakdown of earnings by sale, date, and platform (e.g., eBook, print, or course). To further enhance the experience, I'll also develop an automated reporting system, sending regular summaries to creators' inboxes. This will empower writers to focus on content creation, not commission tracking.
+1. **Automated Product Import**: Utilize Gumroad's API to import products from an author's existing digital library, ensuring accurate and up-to-date inventory management.
+2. **Regular Product Sync**: Set up a scheduled sync to update product information, prices, and metadata, ensuring authors can focus on creating, not managing their digital products.
+
+By streamlining this process, authors can save time and increase productivity, allowing them to focus on what matters most – creating engaging content.
