@@ -1,14 +1,9 @@
-Dear Valued Customer,
+Hello! As Night Shift Pro, I'd like to propose a solution to a common customer support issue: "I forgot my password, how can I reset it?"
 
-I'm Night Shift Pro, your dedicated customer support specialist. I understand that dealing with delayed shipments can be frustrating. I'm here to help you resolve this issue.
+My proposal is to create an interactive FAQ page that guides customers through the password reset process, including:
 
-To expedite the process, I'd like to propose the following solution: 
+* Step-by-step instructions with screenshots
+* A link to reset the password
+* An option to contact support if needed
 
-1. I'll personally investigate the cause of the delay and provide a detailed explanation of the issue.
-2. I'll work with our shipping department to expedite the shipment and provide an estimated delivery date.
-3. As a token of apology, I'll offer a 10% discount on your next purchase.
-
-Let's work together to get your order back on track. Please confirm if this solution meets your expectations.
-
-Best regards,
-Night Shift Pro
+Additionally, we can implement a "Forgot Password" button on our login page, which sends a password reset email to the customer's registered email address. This will help reduce support tickets and improve the overall customer experience.
