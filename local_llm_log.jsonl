@@ -830754,3 +830754,7 @@
 {"action": "ask_error", "error": "timed out", "at": "2026-12-16T08:12:55.115445"}
 {"action": "ask_error", "error": "timed out", "at": "2026-12-16T08:12:55.116463"}
 {"action": "ask_error", "error": "timed out", "at": "2026-12-16T08:12:55.298610"}
+{"action": "ask", "model": "llama3.2:3b", "ok": true, "tokens": 115, "at": "2026-12-16T08:15:10.541509"}
+{"action": "ask", "model": "llama3.2:3b", "ok": true, "tokens": 696, "at": "2026-12-16T08:15:49.334341"}
+{"action": "ask", "model": "llama3.2:3b", "ok": true, "tokens": 76, "at": "2026-12-16T08:15:53.593774"}
+{"action": "ask", "model": "llama3.2:3b", "ok": true, "tokens": 129, "at": "2026-12-16T08:16:00.841099"}
