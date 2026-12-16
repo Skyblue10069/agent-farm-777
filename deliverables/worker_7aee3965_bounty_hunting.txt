@@ -1,10 +1,3 @@
-Proposal: Gumroad Optimal Pricing Strategy
+**Proposal: Optimizing Gumroad Sales via Automated Discounts**
 
-As a seasoned Digital Merchant, I've observed a common issue on Gumroad: inconsistent pricing. Many creators price their products too high or too low, resulting in low sales and missed opportunities. To address this, I propose a pricing strategy that balances affordability with revenue potential.
-
-1. Research competitors and industry standards.
-2. Calculate costs, including production, shipping, and marketing expenses.
-3. Set a tiered pricing structure with discounts for bulk purchases.
-4. Monitor sales and adjust prices accordingly to optimize revenue.
-
-By implementing this strategy, creators can increase sales, boost revenue, and gain a competitive edge on Gumroad.
+As a seasoned Digital Merchant, I propose a solution to a common Gumroad problem: offering discounts to incentivize sales. By implementing automated discounts, we can increase sales and customer engagement. The solution involves setting up a discount system that applies to specific products or during specific time frames. This can be achieved through Gumroad's API and a simple Python script. I propose testing this solution on a small subset of products to gauge its effectiveness. With a success rate of 20% or higher, we can roll out the solution to the entire product catalog, increasing average order value and sales.
